@@ -1,7 +1,7 @@
 /* Indie Web / Y2K nostalgia: teal desktop, Win98-style windows, marquee, counter, 88x31 badges. Independent of the Docusaurus colour mode. */
 .jr { --jr-desk:#1f7a6d; --jr-win:#f4f1e4; --jr-ink:#1d1d1b; --jr-mut:#555248; --jr-green:#2c6e49; --jr-green2:#4f9d73; --jr-gold:#e0a526; --jr-red:#c0392b; --jr-bd:#8d8a7a;
-  --jr-sans: Verdana, 'Trebuchet MS', 'Noto Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; --jr-mono: 'Courier New', Courier, 'Noto Sans Mono', monospace;
-  color: var(--jr-ink); font-family: var(--jr-sans); line-height: 1.6; font-size: 15px;
+  --jr-sans: 'DM Sans Variable', 'DM Sans', 'Noto Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; --jr-display: 'Space Grotesk Variable', 'Space Grotesk', 'Trebuchet MS', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; --jr-mono: 'IBM Plex Mono', 'Courier New', 'Noto Sans Mono', monospace;
+  color: var(--jr-ink); font-family: var(--jr-sans); line-height: 1.6; font-size: 16px;
   background: transparent; }
 .jr * { box-sizing: border-box; }
 .jr-page { padding: 1rem 0 3rem; }
@@ -9,7 +9,7 @@
 .jr-wrap { max-width: 860px; margin: 0 auto; padding: 0 .9rem; }
 .jr a { color: #0b4fb3; text-decoration: underline; }
 .jr a:visited { color: #6b2fa0; }
-.jr h1, .jr h2, .jr h3 { font-family: var(--jr-sans); color: var(--jr-ink); margin: 0; line-height: 1.25; }
+.jr h1, .jr h2, .jr h3 { font-family: var(--jr-display); color: var(--jr-ink); margin: 0; line-height: 1.25; }
 /* marquee */
 .jr-marquee { overflow: hidden; white-space: nowrap; background: #000; color: #7CFC9A; font: 700 .85rem var(--jr-mono); padding: .3rem 0; border: 2px inset #999; margin-bottom: 1rem; }
 .jr-marquee span { display: inline-block; padding-left: 100%; animation: jr-scroll 28s linear infinite; }
@@ -29,11 +29,11 @@
 .jr-stamp { position: absolute; right: 1rem; top: 1rem; transform: rotate(8deg); border: 3px double var(--jr-red); color: var(--jr-red); font: 700 .8rem var(--jr-mono); letter-spacing: .15em; padding: .2rem .5rem; opacity: .8; }
 .jr-badges { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0 0 1rem; }
 .jr-badges li { display: flex; flex-direction: column; align-items: center; min-width: 7.4rem; padding: .3rem .5rem; background: #222; color: #fff; border: 2px outset #bbb; text-align: center; }
-.jr-badges b { font: 700 1.2rem var(--jr-mono); color: var(--jr-gold); line-height: 1.2; }
+.jr-badges b { font: 700 1.25rem var(--jr-display); color: var(--jr-gold); line-height: 1.2; }
 .jr-badges span { font-size: .65rem; text-transform: uppercase; letter-spacing: .05em; }
 .jr-counter { font: .78rem var(--jr-mono); color: var(--jr-mut); margin-bottom: 1rem; }
 .jr-digits { display: inline-block; background: #000; color: #ff4d4d; padding: .1rem .35rem; letter-spacing: .15em; border: 2px inset #888; font-weight: 700; }
-.jr .jr-btn { display: inline-block; background: #d8d4c3; color: var(--jr-ink); font: 700 .85rem var(--jr-sans); padding: .45rem 1.1rem; border: 2px solid; border-color: #fff #555 #555 #fff; text-decoration: none; }
+.jr .jr-btn { display: inline-block; background: #d8d4c3; color: var(--jr-ink); font: 700 .9rem var(--jr-display); padding: .45rem 1.1rem; border: 2px solid; border-color: #fff #555 #555 #fff; text-decoration: none; }
 .jr .jr-btn:active { border-color: #555 #fff #fff #555; }
 .jr .jr-btn:hover { background: var(--jr-gold); }
 /* arc */
@@ -96,3 +96,5 @@
   .jr-hrow { grid-template-columns: 5.6rem 1fr 2.6rem; }
   .jr-badges li { min-width: 6.4rem; }
 }
+
+.jr[lang='vi'] { --jr-sans: 'Be Vietnam Pro', 'Noto Sans', sans-serif; }

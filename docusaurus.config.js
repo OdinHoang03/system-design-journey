@@ -8,6 +8,7 @@ const config = {
   favicon: 'img/favicon.svg',
 
   future: {v4: true},
+  clientModules: ['./src/clientModules/fonts.js'],
 
   url: 'https://odinhoang03.github.io',
   baseUrl: '/system-design-journey/',
