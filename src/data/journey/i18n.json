@@ -180,8 +180,8 @@
     "id": "2023-09-30|ShoGear"
    },
    {
-    "title": "A month of experiments: 112 commits",
-    "story": "From eye-tracking and image search to n-grams, every spark of an idea got tried out. The most experimental month wrapped up right before real-world projects began.",
+    "title": "Smart Reading App: reading with your eyes",
+    "story": "A course project for Image Processing and Applications (CS406), a team of three, January 2024. The webcam tracks the face and pupils with WebGazer; the user calibrates by clicking green dots so the model can map gaze to screen coordinates. Then a PDF is uploaded and the page scrolls smoothly by itself as the reader's eyes move, no mouse needed. The interface is in Vietnamese and runs entirely in the browser. That same month the whole journey logged 112 commits, with other experiments like image search and n-grams.",
     "evidence_label": "Public repo",
     "id": "2024-01-02|Eye-tracking & truy xuất ảnh"
    },
@@ -505,8 +505,8 @@
     "id": "2023-09-30|ShoGear"
    },
    {
-    "title": "满是奇思妙想的试验月：112 次 commit",
-    "story": "从 eye-tracking、以图搜图到 n-gram，脑中闪过的每一个念头都拿来试了一遍。在踏入真实项目之前，这个试验最密集的月份就此落幕。",
+    "title": "Smart Reading App：用目光阅读",
+    "story": "这是《图像处理及应用》课程（CS406）的小组项目，三人团队，2024 年 1 月。摄像头借助 WebGazer 跟踪人脸和瞳孔；用户点击绿色圆点完成校准，让模型把视线映射到屏幕坐标。随后上传 PDF，页面会随读者的目光平滑自动滚动，无需鼠标。界面为越南语，完全在浏览器中运行。同月整个旅程共有 112 次提交，还有图像检索和 n-gram 等其他实验。",
     "evidence_label": "公开仓库",
     "id": "2024-01-02|Eye-tracking & truy xuất ảnh"
    },
