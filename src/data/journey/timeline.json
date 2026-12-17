@@ -666,7 +666,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/Openedu-project/openedu-ai-core"
    },
-   "id": "2024-10-07|openedu-ai-core"
+   "id": "2024-10-07|openedu-ai-core",
+   "image": "openedu-agent",
+   "image_label": "OpenEdu · AI Agent (account name masked)"
   },
   {
    "date": "2025-01-15",
