@@ -546,7 +546,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/ukaxg.github.io"
    },
-   "id": "2021-11-08|ukaxg.github.io"
+   "id": "2021-11-08|ukaxg.github.io",
+   "image": "ukaxg",
+   "site": "https://odinhoang03.github.io/ukaxg.github.io/"
   },
   {
    "date": "2023-04-04",
@@ -574,7 +576,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/shogear"
    },
-   "id": "2023-09-30|ShoGear"
+   "id": "2023-09-30|ShoGear",
+   "image": "shogear",
+   "site": "https://shogear.vercel.app/"
   },
   {
    "date": "2024-01-02",
@@ -588,7 +592,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/eyetracking"
    },
-   "id": "2024-01-02|Eye-tracking & truy xuất ảnh"
+   "id": "2024-01-02|Eye-tracking & truy xuất ảnh",
+   "image": "eyetracking",
+   "site": "https://eyetracking-ruddy.vercel.app/"
   },
   {
    "date": "2024-02-05",
@@ -602,7 +608,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/numerology"
    },
-   "id": "2024-02-05|Numerology"
+   "id": "2024-02-05|Numerology",
+   "image": "numerology",
+   "site": "https://thansohoconline.vercel.app/"
   },
   {
    "date": "2024-05-13",
@@ -742,7 +750,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs"
    },
-   "id": "2025-09-17|thucchien.ai-docs"
+   "id": "2025-09-17|thucchien.ai-docs",
+   "image": "docs",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-01-29",
@@ -756,7 +766,9 @@
     "label": "Repo công khai (số liệu người đóng góp từ GitHub)",
     "url": "https://github.com/OAI-Labs/xfmr-zem"
    },
-   "id": "2026-01-29|xfmr-zem"
+   "id": "2026-01-29|xfmr-zem",
+   "image": "zem",
+   "site": "https://zem.note.transformerlabs.ai/"
   },
   {
    "date": "2026-03-10",
@@ -784,7 +796,9 @@
     "label": "git agent-code-review@5c3f3fad (repo private)",
     "url": null
    },
-   "id": "2026-03-12|agent-code-review (Phoenix)"
+   "id": "2026-03-12|agent-code-review (Phoenix)",
+   "image": "phoenix",
+   "image_label": "Phoenix · onboarding"
   },
   {
    "date": "2026-04-23",
@@ -798,7 +812,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/vibe-flow"
    },
-   "id": "2026-04-23|vibe-flow"
+   "id": "2026-04-23|vibe-flow",
+   "image": "vibeflow",
+   "site": "https://oai-labs.github.io/vibe-flow/"
   },
   {
    "date": "2026-05-09",
@@ -854,7 +870,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/bo-cui-chill-game"
    },
-   "id": "2026-08-21|bo-cui-chill-game"
+   "id": "2026-08-21|bo-cui-chill-game",
+   "image": "bocui",
+   "site": "https://odinhoang03.github.io/bo-cui-chill-game/"
   },
   {
    "date": "2026-09-07",
@@ -952,7 +970,9 @@
     "label": "PR công khai #1",
     "url": "https://github.com/OdinHoang03/system-design-journey/pull/1"
    },
-   "id": "2026-11-02|system-design-journey"
+   "id": "2026-11-02|system-design-journey",
+   "image": "sdj",
+   "site": "https://odinhoang03.github.io/system-design-journey/"
   },
   {
    "date": "2026-11-07",
@@ -1163,5 +1183,31 @@
     "prs": 0
    }
   ]
- }
+ },
+ "gallery": [
+  {
+   "id": "webdev",
+   "image": "webdev",
+   "site": "https://webdev-alpha-sepia.vercel.app/",
+   "year": "2023",
+   "name": "webdev",
+   "caption": "Một trang giỏ hàng thử nghiệm với danh sách sản phẩm."
+  },
+  {
+   "id": "randomwinner",
+   "image": "randomwinner",
+   "site": "https://random-winner-game-sage-omega.vercel.app/",
+   "year": "2024",
+   "name": "random-winner-game",
+   "caption": "Trò chọn người thắng ngẫu nhiên, nối với ví Web3."
+  },
+  {
+   "id": "veline",
+   "image": "veline",
+   "site": "https://veline.vercel.app/",
+   "year": "2024",
+   "name": "veline",
+   "caption": "Trang giới thiệu một ứng dụng tài chính, nền tối và chữ gradient."
+  }
+ ]
 }

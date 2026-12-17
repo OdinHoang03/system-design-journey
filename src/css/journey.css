@@ -98,3 +98,13 @@
 }
 
 .jr[lang='vi'] { --jr-sans: 'Be Vietnam Pro', 'Noto Sans', sans-serif; }
+
+/* screenshots of live sites */
+.jr-shot { display: block; margin: .3rem 0 .7rem; border: 2px solid; border-color: #fff #555 #555 #fff; background: #d8d4c3; text-decoration: none !important; }
+.jr-shot-bar { display: block; font: 600 .7rem var(--jr-mono); background: #d8d4c3; color: var(--jr-ink); padding: .15rem .5rem; border-bottom: 2px solid #8d8a7a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jr-shot-bar::before { content: '◀ ▶ ⟳  '; letter-spacing: .1em; color: var(--jr-mut); }
+.jr-shot img { display: block; width: 100%; height: auto; border: 0; transition: filter .2s; }
+.jr-shot:hover img { filter: brightness(1.05) saturate(1.1); }
+.jr-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.jr-gallery .jr-win { margin: 0; }
+.jr-gallery figcaption { font-size: .85rem; color: var(--jr-mut); }
