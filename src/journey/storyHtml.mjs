@@ -67,7 +67,7 @@ function card(m, ui, n, img) {
   const link = ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.label)}</a>` : `<span>${esc(ev.label)}</span>`;
   const file = m.project.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24) || 'memory';
   return `<article class="jr-win jr-card jr-reveal${m.kind === 'foldy' ? ' jr-card-foldy' : ''}"><div class="jr-bar"><span>${dot(m.date)}  ~/${file}.html</span><i aria-hidden="true">_ □ ×</i></div>` +
-    `<div class="jr-in-win"><div class="jr-proj"><span class="jr-no-card">#${String(n).padStart(2, '0')}</span> ${esc(m.project)}${m.visibility === 'private' ? ` <em>[${esc(ui.private)}]</em>` : ''}${m.kind === 'foldy' ? ` <b class="jr-new">${esc(ui.new_badge)}</b>` : ''}</div><h3>${esc(m.title)}</h3><p>${esc(m.story)}</p>${shot(m, ui, img)}` +
+    `<div class="jr-in-win"><div class="jr-proj"><span class="jr-no-card">#${String(n).padStart(2, '0')}</span> ${esc(m.project)}${m.visibility === 'private' ? ` <em>[${esc(ui.private)}]</em>` : ''}${m.kind === 'foldy' ? ` <b class="jr-new">${esc(ui.new_badge)}</b>` : ''}</div><h3>${esc(m.title)}</h3><p>${esc(m.story)}</p>${shot(m, ui, img)}${(m.extra_images || []).map((e) => shot(e, ui, img)).join('')}` +
     `<div class="jr-ev">${esc(ui.evidence)} » ${link}</div></div></article>`;
 }
 

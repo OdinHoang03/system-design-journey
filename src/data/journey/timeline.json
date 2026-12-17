@@ -986,7 +986,15 @@
     "label": "git aitc-tournament@9eadb45 (repo private)",
     "url": null
    },
-   "id": "2026-11-07|aitc-tournament"
+   "id": "2026-11-07|aitc-tournament",
+   "image": "aitc-live",
+   "image_label": "AITC semifinal · live scoreboard (VTV2)",
+   "extra_images": [
+    {
+     "image": "aitc-question",
+     "image_label": "AITC semifinal · live question (VTV2)"
+    }
+   ]
   },
   {
    "date": "2026-11-10",
