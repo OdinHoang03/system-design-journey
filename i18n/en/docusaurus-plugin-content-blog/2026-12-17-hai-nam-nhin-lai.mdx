@@ -1,0 +1,80 @@
+---
+slug: hai-nam-nhin-lai
+title: "Over Two Years Looking Back: From the First Commit to Foldy"
+description: "The story of a dev, dozens of repos, and busy seasons back to back, tracing every milestone from 2021 to December 2026."
+authors: []
+tags: [hành-trình]
+---
+
+import JourneyChart from '@site/src/components/JourneyChart';
+
+> Today is December 17, 2026. Open on the desk is a logbook of 1,176 tasks, more than 2,800 pull requests, and over 1,900 public commits. Let's trace the trail back to day one.
+
+{/* truncate */}
+
+## Prologue: What the Numbers Tell
+
+System Design Journey usually talks about scaling a small app into a system serving millions of users. This post goes the other way: looking at how **a dev** grew from a small app to real production systems, following the footprints left behind on GitHub, in the Foldy task log, and across the repos on the staging machine.
+
+Each chapter marks a stretch of the road, and every milestone has receipts. Private projects are mentioned by name only, without going into details. A scrollable timeline complete with animations and charts lives on [the Journey page](/story).
+
+<JourneyChart kind="months" />
+
+## Chapter 1. The First Lines of Code (2021 – 2023)
+
+It all began on **November 8, 2021**, with a static website and roughly forty commits in that very first month. After a fairly long quiet spell, the trail picked back up in **April 2023** with a group project called WinformFamilyTree: 25 pull requests over three months. That was where a dev first settled into the rhythm of branching off, opening a PR, and waiting for teammates to merge it in.
+
+Late 2023 brought an e-commerce store with its own server, totaling 91 commits. Nothing grand in scale yet, but a working habit had already taken shape: one branch per change, one PR per branch.
+
+## Chapter 2. Learning by Building for Real (2024 – 2025)
+
+**January 2024** kicked off with a grab bag of experiments—eye-tracking, image search, n-grams—adding up to 112 commits. A string of private side projects followed until **August 2024** hit a memorable mark: 107 pull requests, mostly spent rewriting a legacy product and building a Telegram crypto news bot.
+
+On **October 7, 2024**, the first pull request landed in OpenEdu AI Core. Over time, that repo would gather more commits than any other along the journey, reaching 701 commits. Running in parallel were Web3 and AI agent projects, lifting **April 2025** to the peak of the pre-Phoenix era: 101 pull requests in a single month.
+
+On this stretch of the road, the real lessons no longer came from textbooks: reading and reviewing other people's code, collaborating with a larger team, and juggling several live projects at once.
+
+## Chapter 3. AI Thực Chiến Goes Live (September 2025 – February 2026)
+
+From **September 15–17, 2025**, setting up Ansible for the LiteLLM proxy and launching the thucchien.ai documentation site came together back to back. From then on, the shared AI gateway and the public docs site became the two pillars of the AI Thực Chiến competition.
+
+Early in 2026, that infrastructure thread continued with `xfmr-zem`—a data-processing framework bringing multiple tools into a single pipeline.
+
+## Chapter 4. Phoenix and a Thousand-Plus Pull Requests (March – September 2026)
+
+On **March 10–12, 2026**, the admin Discord bot and the Phoenix grading platform got their first commits one after the other. From that milestone on, the pace shifted into a different gear altogether: Phoenix alone sailed past 1,100 pull requests, while the Discord bot racked up 777 commits.
+
+Tucked along that long stretch were a few smaller milestones worth remembering:
+
+- **April–May**: built `vibe-flow` from scratch—a multi-agent orchestration plugin—and opened a pull request to add it to the community plugin registry.
+- **May 9–11**: added RBAC permissions to Phoenix, along with the frontend for Demo Day.
+- **July 22–24**: welcomed a new cohort. Both the bot and Phoenix were reworked in three days so teams were no longer tied to Discord roles, opening the door to more flexible onboarding.
+- **August 21**: took a detour to build a 3D wood-chopping game for a breather in the middle of a busy season.
+- **September 7**: started rewriting the backend in Rust using the strangler fig pattern—swapping out pieces one by one while keeping the schema intact.
+
+## Chapter 5. Foldy and Projects Blooming All at Once (October – December 2026)
+
+**September–October** swung back to infrastructure and documentation for Round 2 of AI Thực Chiến Season 2, along with a small bug-fix pull request sent upstream to LiteLLM.
+
+On **October 26, 2026**, Foldy was born with task #1. Just 52 days later, the ledger had thickened to **1,176 tasks**, 632 of them paired with a PR. November alone peaked at 622 tasks.
+
+<JourneyChart kind="foldy" />
+
+Packed into three days from October 27–29, six new projects sprouted all at once: job hunting, resource scheduling, flood mapping, health research, explainer videos, and logical reasoning. On **November 2**, this very System Design Journey blog welcomed 29 posts in a single day. Then on **November 7**, it was the Semifinals competition system's turn, tallying 188 pull requests. Even so, the closing days of the year still saved room to play: a chibi life simulator and a macOS-inspired Windows interface written in Rust.
+
+## Lessons Learned
+
+A few quiet truths that surface from the data itself, not from lectures:
+
+1. **Keep the rhythm with branches and PRs.** The one-PR-per-change habit has stuck around since 2023—and it's the reason every step can still be traced today.
+2. **Building for real teaches faster than exercises.** The two busiest months before Phoenix (August 2024 and April 2025) both happened while shipping real products with a team.
+3. **Build your own tools.** From `vibe-flow` to Foldy, small custom tools made everything that came after move noticeably faster.
+4. **Replace piece by piece instead of tearing it all down.** A Rust backend running on the same schema is a pocket-sized version of a classic System Design principle.
+5. **You can only look back if you keep a record.** This post exists because the task log and git history are still intact.
+6. **Always leave a corner for play.** Right in the middle of the busiest seasons, there was always a small project just to catch a breath.
+
+## Today
+
+Right now, Foldy keeps the beat of orchestration, dozens of repos keep humming along in parallel, and there is still room ahead for the next project. To walk the journey milestone by milestone, open [the Journey page](/story); and if you'd like to trace the numbers yourself, the source lives in `src/data/journey/timeline.md` in this repo.
+
+*Sources: GitHub (public commits and PRs), Foldy task log #1–#1176, and repos on vm-stag. No secrets, student data, or team data are included; private repos are referenced by project name only. Jira access has not been granted yet, so it is left out of this post.*
