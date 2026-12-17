@@ -1,0 +1,80 @@
+---
+slug: hai-nam-nhin-lai
+title: "Hơn hai năm nhìn lại: từ commit đầu tiên đến Foldy"
+description: "Câu chuyện về một dev, hàng chục repo và những mùa bận rộn nối nhau, kể theo từng chặng đường từ 2021 đến 12/2026."
+authors: []
+tags: [hành-trình]
+---
+
+import JourneyChart from '@site/src/components/JourneyChart';
+
+> Hôm nay là 17/12/2026. Có một sổ ghi 1.176 task, hơn 2.800 pull request và hơn 1.900 commit công khai. Thử đi ngược về cái ngày đầu tiên xem.
+
+{/* truncate */}
+
+## Mở đầu: những con số kể gì
+
+System Design Journey là blog dạy cách đưa một app nhỏ thành hệ thống triệu người dùng. Bài này thì làm chuyện ngược lại: nhìn xem **một dev** đã đi từ app nhỏ đến những hệ thống thật như thế nào, qua dấu vết để lại trên GitHub, trong sổ task Foldy và trên các repo ở máy staging.
+
+Cách đọc: mỗi chương là một chặng, mỗi cột mốc có dẫn chứng. Dự án nào để private thì bài chỉ gọi tên, không kể chi tiết. Bản cuộn theo thời gian, có hiệu ứng và biểu đồ, nằm ở [trang Hành trình](/story).
+
+<JourneyChart kind="months" />
+
+## Chương 1. Những dòng code đầu tiên (2021 – 2023)
+
+Dấu vết đầu tiên là ngày **8/11/2021**: một trang web tĩnh, chừng bốn mươi commit trong tháng đầu. Sau đó là một khoảng lặng dài, rồi đến **tháng 4/2023** với đồ án nhóm WinformFamilyTree: 25 pull request trong ba tháng. Đây là lúc quen với cảnh chia nhánh, mở PR và chờ đồng đội gộp.
+
+Cuối năm 2023 có thêm một cửa hàng thương mại điện tử cùng server riêng (91 commit). Chưa có gì lớn, nhưng thói quen đã thành: mỗi thay đổi một nhánh, mỗi nhánh một PR.
+
+## Chương 2. Học bằng cách làm thật (2024 – 2025)
+
+**Tháng 1/2024** là tháng thí nghiệm: eye-tracking, tìm ảnh, n-gram, 112 commit. Rồi những dự án cá nhân private nối nhau, và đến **tháng 8/2024** có một con số đáng nhớ: 107 pull request, hầu hết cho việc viết lại một sản phẩm cũ và dựng bot Telegram tin tức crypto.
+
+**7/10/2024**: pull request đầu tiên của OpenEdu AI Core. Repo này sẽ thành nơi có nhiều commit nhất của cả hành trình (701 commit). Song song là các dự án Web3 và AI agent, và **tháng 4/2025** đạt đỉnh trước thời Phoenix với 101 pull request trong một tháng.
+
+Ở chặng này, thứ học được không nằm trong giáo trình: review code của người khác, làm việc với team đông, giữ nhiều dự án cùng lúc.
+
+## Chương 3. AI Thực Chiến lên sóng (9/2025 – 2/2026)
+
+**15–17/9/2025**: dựng Ansible cho LiteLLM proxy rồi mở trang tài liệu thucchien.ai. Cổng AI dùng chung và tài liệu công khai trở thành hai trụ cột của cuộc thi AI Thực Chiến.
+
+Đầu 2026, tiếp tục chặng hạ tầng với `xfmr-zem`, một khung xử lý dữ liệu gom nhiều công cụ thành pipeline.
+
+## Chương 4. Phoenix và những ngàn pull request (3 – 9/2026)
+
+**10–12/3/2026**: bot Discord quản trị và nền tảng chấm bài Phoenix có commit đầu tiên. Từ đây tốc độ đổi hẳn: riêng Phoenix có hơn 1.100 pull request, riêng bot Discord có 777 commit.
+
+Giữa chặng có những cột mốc nhỏ mà đáng nhớ:
+
+- **Tháng 4–5**: tự làm `vibe-flow`, plugin điều phối nhiều agent, rồi gửi pull request đưa nó vào danh sách plugin cộng đồng.
+- **9–11/5**: phân quyền RBAC cho Phoenix, và frontend Demo Day.
+- **22–24/7**: một cohort mới đến. Bot và Phoenix cùng được sửa trong ba ngày để đội không còn bị buộc vào role Discord và bước onboarding linh hoạt hơn.
+- **21/8**: một game bổ củi 3D để thở giữa mùa bận.
+- **7/9**: bắt đầu viết lại backend bằng Rust, theo kiểu strangler fig: thay từng đoạn, giữ nguyên schema.
+
+## Chương 5. Foldy và những dự án nở cùng lúc (10 – 12/2026)
+
+**Tháng 9–10**: hạ tầng và tài liệu vòng 2 của AI Thực Chiến mùa 2, kèm một pull request sửa nhỏ gửi lên LiteLLM upstream.
+
+**26/10/2026**: Foldy ra đời, task số 1. Chỉ 52 ngày sau, sổ đã có **1.176 task**, trong đó 632 task có PR. Tháng 11 là đỉnh với 622 task.
+
+<JourneyChart kind="foldy" />
+
+Trong ba ngày 27–29/10, sáu dự án mới nở ra cùng lúc: tìm việc, lập lịch tài nguyên, bản đồ ngập, nghiên cứu sức khoẻ, video giải thích và suy luận logic. **2/11**: blog System Design Journey này có 29 bài trong một ngày. **7/11**: hệ thống thi đấu Bán kết, với 188 pull request. Và những ngày cuối năm vẫn còn chỗ để chơi: mô phỏng cuộc sống chibi và giao diện Windows kiểu macOS viết bằng Rust.
+
+## Bài học
+
+Những điều dữ liệu cho thấy, không phải lời răn:
+
+1. **Giữ nhịp bằng nhánh và PR.** Thói quen mỗi thay đổi một PR có từ năm 2023, và là lý do có thể nhìn lại từng bước hôm nay.
+2. **Làm thật dạy nhanh hơn bài tập.** Hai tháng đông nhất trước Phoenix (8/2024 và 4/2025) đều là lúc làm sản phẩm thật cùng team.
+3. **Tự làm công cụ cho mình.** `vibe-flow` rồi Foldy: công cụ nhỏ làm mọi việc sau đó nhanh hơn.
+4. **Thay từng đoạn thay vì đập đi.** Rust backend chạy cùng schema là bản sao nhỏ của một nguyên tắc System Design.
+5. **Ghi lại thì mới nhìn lại được.** Bài này viết được vì có sổ task và lịch sử git.
+6. **Chừa chỗ cho trò chơi.** Giữa các mùa bận luôn có một dự án để thở.
+
+## Hiện tại
+
+Foldy điều phối, hàng chục repo cùng chạy, và vẫn còn chỗ cho dự án kế tiếp. Nếu muốn xem lại hành trình theo từng mốc, mở [trang Hành trình](/story); nếu muốn đào số liệu, nguồn nằm ở `src/data/journey/timeline.md` trong repo.
+
+*Nguồn: GitHub (commit công khai, PR), sổ task Foldy #1–#1176 và repo trên vm-stag. Không có secret, dữ liệu học viên hay đội thi; repo private chỉ nêu tên dự án. Jira chưa được cấp quyền nên chưa có trong bài.*

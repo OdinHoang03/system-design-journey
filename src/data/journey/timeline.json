@@ -1,0 +1,967 @@
+{
+ "generated": "2026-12-17",
+ "scope": "GitHub OdinHoang03 (commit công khai, PR công khai và private ở mức đếm), Foldy task #1–#1176, repo trên vm-stag",
+ "sources": {
+  "github_commits": "GraphQL contributionsCollection theo tháng, chỉ commit công khai (commit private không hiện trong số này)",
+  "github_prs": "gh search prs --author OdinHoang03, đếm theo ngày tạo, gồm repo private; chỉ tính từ 2022-12",
+  "foldy": "work-tracker tasks show 1..1176, đếm theo created_at; tiêu đề task không đưa vào",
+  "vmstag": "git log --all trên 20 repo local, mỗi remote đếm một lần"
+ },
+ "privacy": "Không có secret, dữ liệu học viên hay đội thi. Repo private chỉ nêu tên dự án; bằng chứng của chúng là mã task Foldy hoặc mã commit rút gọn, không có link.",
+ "totals": {
+  "months": 62,
+  "public_commits": 1914,
+  "pull_requests": 2822,
+  "foldy_tasks": 1176,
+  "foldy_tasks_with_pr": 632,
+  "vmstag_repo_commits": 9641,
+  "first_commit": "2021-11-08"
+ },
+ "phases": [
+  {
+   "id": "mo-dau",
+   "range": [
+    "2021-11",
+    "2023-12"
+   ],
+   "name": "Những dòng code đầu tiên",
+   "tone": "Từ trang web cá nhân đến đồ án nhóm đầu tiên"
+  },
+  {
+   "id": "web3-ai",
+   "range": [
+    "2024-01",
+    "2025-08"
+   ],
+   "name": "Học bằng cách làm thật",
+   "tone": "Startup, Web3, AI agent: ship thật cùng team"
+  },
+  {
+   "id": "thuc-chien",
+   "range": [
+    "2025-09",
+    "2026-02"
+   ],
+   "name": "AI Thực Chiến lên sóng",
+   "tone": "Gateway, tài liệu và hạ tầng cho cuộc thi"
+  },
+  {
+   "id": "phoenix",
+   "range": [
+    "2026-03",
+    "2026-09"
+   ],
+   "name": "Phoenix và AI20K",
+   "tone": "Một nền tảng chấm bài, một con bot, hàng nghìn PR"
+  },
+  {
+   "id": "foldy",
+   "range": [
+    "2026-10",
+    "2026-12"
+   ],
+   "name": "Foldy và những dự án mới",
+   "tone": "Một trợ lý điều phối, và nhiều dự án nở cùng lúc"
+  }
+ ],
+ "series": [
+  {
+   "month": "2021-11",
+   "github_public_commits": 41,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2021-12",
+   "github_public_commits": 2,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-01",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-02",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-03",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-04",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-05",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-06",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-07",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-08",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-09",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-10",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-11",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2022-12",
+   "github_public_commits": 1,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-01",
+   "github_public_commits": 1,
+   "pull_requests": 1,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-02",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-03",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-04",
+   "github_public_commits": 46,
+   "pull_requests": 8,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-05",
+   "github_public_commits": 81,
+   "pull_requests": 5,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-06",
+   "github_public_commits": 60,
+   "pull_requests": 13,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-07",
+   "github_public_commits": 4,
+   "pull_requests": 1,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-08",
+   "github_public_commits": 9,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-09",
+   "github_public_commits": 11,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-10",
+   "github_public_commits": 2,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-11",
+   "github_public_commits": 38,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2023-12",
+   "github_public_commits": 49,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-01",
+   "github_public_commits": 112,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-02",
+   "github_public_commits": 46,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-03",
+   "github_public_commits": 19,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-04",
+   "github_public_commits": 1,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-05",
+   "github_public_commits": 17,
+   "pull_requests": 58,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-06",
+   "github_public_commits": 1,
+   "pull_requests": 17,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-07",
+   "github_public_commits": 3,
+   "pull_requests": 5,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-08",
+   "github_public_commits": 6,
+   "pull_requests": 107,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-09",
+   "github_public_commits": 7,
+   "pull_requests": 45,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-10",
+   "github_public_commits": 204,
+   "pull_requests": 75,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-11",
+   "github_public_commits": 123,
+   "pull_requests": 15,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2024-12",
+   "github_public_commits": 65,
+   "pull_requests": 14,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2025-01",
+   "github_public_commits": 210,
+   "pull_requests": 26,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 0
+  },
+  {
+   "month": "2025-02",
+   "github_public_commits": 173,
+   "pull_requests": 55,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 16
+  },
+  {
+   "month": "2025-03",
+   "github_public_commits": 129,
+   "pull_requests": 55,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 13
+  },
+  {
+   "month": "2025-04",
+   "github_public_commits": 1,
+   "pull_requests": 101,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 41
+  },
+  {
+   "month": "2025-05",
+   "github_public_commits": 0,
+   "pull_requests": 77,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 77
+  },
+  {
+   "month": "2025-06",
+   "github_public_commits": 0,
+   "pull_requests": 42,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 42
+  },
+  {
+   "month": "2025-07",
+   "github_public_commits": 0,
+   "pull_requests": 16,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 2
+  },
+  {
+   "month": "2025-08",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 25
+  },
+  {
+   "month": "2025-09",
+   "github_public_commits": 108,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 163
+  },
+  {
+   "month": "2025-10",
+   "github_public_commits": 60,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 82
+  },
+  {
+   "month": "2025-11",
+   "github_public_commits": 36,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 31
+  },
+  {
+   "month": "2025-12",
+   "github_public_commits": 2,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 120
+  },
+  {
+   "month": "2026-01",
+   "github_public_commits": 0,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 20
+  },
+  {
+   "month": "2026-02",
+   "github_public_commits": 30,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 153
+  },
+  {
+   "month": "2026-03",
+   "github_public_commits": 3,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 719
+  },
+  {
+   "month": "2026-04",
+   "github_public_commits": 18,
+   "pull_requests": 0,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 649
+  },
+  {
+   "month": "2026-05",
+   "github_public_commits": 23,
+   "pull_requests": 186,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 640
+  },
+  {
+   "month": "2026-06",
+   "github_public_commits": 46,
+   "pull_requests": 251,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 859
+  },
+  {
+   "month": "2026-07",
+   "github_public_commits": 1,
+   "pull_requests": 214,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 927
+  },
+  {
+   "month": "2026-08",
+   "github_public_commits": 61,
+   "pull_requests": 220,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 959
+  },
+  {
+   "month": "2026-09",
+   "github_public_commits": 22,
+   "pull_requests": 299,
+   "foldy_tasks": 0,
+   "vmstag_repo_commits": 1091
+  },
+  {
+   "month": "2026-10",
+   "github_public_commits": 26,
+   "pull_requests": 321,
+   "foldy_tasks": 328,
+   "vmstag_repo_commits": 999
+  },
+  {
+   "month": "2026-11",
+   "github_public_commits": 12,
+   "pull_requests": 425,
+   "foldy_tasks": 622,
+   "vmstag_repo_commits": 1367
+  },
+  {
+   "month": "2026-12",
+   "github_public_commits": 4,
+   "pull_requests": 170,
+   "foldy_tasks": 226,
+   "vmstag_repo_commits": 646
+  }
+ ],
+ "foldy_by_project": {
+  "2026-10": {
+   "aithucchien": 46,
+   "ai20k": 22,
+   "ops": 159,
+   "chưa phân loại": 30,
+   "jobsurvey": 3,
+   "dreamai": 8,
+   "floute": 10,
+   "health": 3,
+   "content": 47
+  },
+  "2026-11": {
+   "aithucchien": 99,
+   "ops": 73,
+   "ai20k": 339,
+   "learning": 15,
+   "chưa phân loại": 31,
+   "content": 14,
+   "floute": 1,
+   "health": 1,
+   "infra": 29,
+   "winmac": 10,
+   "life": 10
+  },
+  "2026-12": {
+   "aithucchien": 150,
+   "chưa phân loại": 27,
+   "ai20k": 20,
+   "infra": 13,
+   "ops": 16
+  }
+ },
+ "milestones": [
+  {
+   "date": "2021-11-08",
+   "month": "2021-11",
+   "project": "ukaxg.github.io",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Dòng commit đầu tiên trên GitHub",
+   "story": "Trang web tĩnh, vài chục commit trong tháng đầu: lần đầu thấy chữ của mình hiện trên internet.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OdinHoang03/ukaxg.github.io"
+   }
+  },
+  {
+   "date": "2023-04-04",
+   "month": "2023-04",
+   "project": "WinformFamilyTree",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Đồ án nhóm đầu tiên: phần mềm cây gia phả",
+   "story": "25 pull request trong ba tháng: học cách chia nhánh, review và gộp code với đồng đội.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OdinHoang03/WinformFamilyTree"
+   }
+  },
+  {
+   "date": "2023-09-30",
+   "month": "2023-09",
+   "project": "ShoGear",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Cửa hàng thương mại điện tử đầu tay",
+   "story": "Repo thương mại điện tử cùng server đi kèm: 91 commit cho một sản phẩm có cả frontend lẫn backend.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OdinHoang03/shogear"
+   }
+  },
+  {
+   "date": "2024-01-02",
+   "month": "2024-01",
+   "project": "Eye-tracking & truy xuất ảnh",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Tháng thử nghiệm: 112 commit",
+   "story": "Eye-tracking, tìm ảnh, n-gram: tháng nhiều thí nghiệm nhất trước khi vào làm dự án thật.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OdinHoang03/eyetracking"
+   }
+  },
+  {
+   "date": "2024-02-05",
+   "month": "2024-02",
+   "project": "Numerology",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Một app nhỏ, cả frontend lẫn server",
+   "story": "Dự án cá nhân có hẳn một repo frontend và một repo server riêng.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OdinHoang03/numerology"
+   }
+  },
+  {
+   "date": "2024-05-13",
+   "month": "2024-05",
+   "project": "dexbox & pw-server",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Tháng có 58 pull request",
+   "story": "Hai dự án cá nhân private chạy song song, mỗi thay đổi một PR: thói quen làm việc theo nhánh bắt đầu từ đây.",
+   "evidence": {
+    "label": "GitHub PR #1 của dexbox (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2024-08-05",
+   "month": "2024-08",
+   "project": "Rewrite-GFI & Crypto-Panic-Telegram",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Tháng 8/2024: 107 pull request",
+   "story": "Viết lại một sản phẩm cũ và dựng bot Telegram tin tức crypto trong cùng một tháng; lần đầu làm việc trong org OAI-Labs.",
+   "evidence": {
+    "label": "PR trong OAI-Labs (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2024-10-07",
+   "month": "2024-10",
+   "project": "openedu-ai-core",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Bắt đầu OpenEdu AI Core",
+   "story": "Pull request đầu tiên của dự án AI cho nền tảng giáo dục; về sau là repo nhiều commit nhất của hành trình: 701 commit.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/Openedu-project/openedu-ai-core"
+   }
+  },
+  {
+   "date": "2025-01-15",
+   "month": "2025-01",
+   "project": "pluton-core",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Sang thế giới Web3 và AI agent",
+   "story": "Cùng lúc làm OpenEdu và lõi agent cho PlutonAi (78 commit ở repo này); tháng 1/2025 cả hành trình đạt đỉnh 210 commit công khai.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/PlutonAi-HQ/pluton-core"
+   }
+  },
+  {
+   "date": "2025-04-30",
+   "month": "2025-04",
+   "project": "openedu-ai-core",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Tháng 4/2025: 101 pull request",
+   "story": "Hai dự án AI agent chạy chung (68 PR cho OpenEdu, 31 cho dự án agent thứ hai). Tháng bận nhất trước thời kỳ Phoenix.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/Openedu-project/openedu-ai-core"
+   }
+  },
+  {
+   "date": "2025-09-15",
+   "month": "2025-09",
+   "project": "ansible-litellm-proxy",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Cổng AI đầu tiên cho thực chiến",
+   "story": "Ansible dựng LiteLLM proxy: một cửa duy nhất để các đội gọi model.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OAI-Labs/ansible-litellm-proxy"
+   }
+  },
+  {
+   "date": "2025-09-17",
+   "month": "2025-09",
+   "project": "thucchien.ai-docs",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Tài liệu thucchien.ai ra đời",
+   "story": "Trang docs công khai cho cuộc thi AI Thực Chiến, 223 commit tính đến nay.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OAI-Labs/thucchien.ai-docs"
+   }
+  },
+  {
+   "date": "2026-01-29",
+   "month": "2026-01",
+   "project": "xfmr-zem",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Framework dữ liệu cho pipeline",
+   "story": "Gom ZenML, NeMo Curator và DataJuicer thành một khung xử lý dữ liệu đa lĩnh vực.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OAI-Labs/xfmr-zem"
+   }
+  },
+  {
+   "date": "2026-03-10",
+   "month": "2026-03",
+   "project": "discord-agent-vbi",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Con bot quản trị Discord",
+   "story": "Bot với admin API và MCP server cho cộng đồng học viên: 777 commit sau chín tháng.",
+   "evidence": {
+    "label": "git discord-agent-vbi@e68c920 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-03-12",
+   "month": "2026-03",
+   "project": "agent-code-review (Phoenix)",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Phoenix: commit đầu tiên",
+   "story": "Nền tảng AI20K chấm bài bằng agent. Từ đây đến cuối năm là hơn 5.000 commit trên mọi nhánh và hơn 1.100 pull request.",
+   "evidence": {
+    "label": "git agent-code-review@5c3f3fad (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-04-23",
+   "month": "2026-04",
+   "project": "vibe-flow",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Tự làm công cụ cho chính mình",
+   "story": "Plugin điều phối nhiều agent theo làn sóng; sau đó gửi pull request đưa vào danh sách plugin cộng đồng.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OAI-Labs/vibe-flow"
+   }
+  },
+  {
+   "date": "2026-05-09",
+   "month": "2026-05",
+   "project": "agent-code-review",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Phân quyền cho cả nền tảng",
+   "story": "RBAC bằng Casbin, trang quản trị người dùng và cohort: Phoenix trưởng thành từ công cụ thành nền tảng.",
+   "evidence": {
+    "label": "PR OAI-24 đến OAI-35 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-05-11",
+   "month": "2026-05",
+   "project": "demo-day-frontend",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Mặt tiền Demo Day",
+   "story": "Frontend Next.js cho ngày trình diễn của các đội.",
+   "evidence": {
+    "label": "git demo-day-frontend@eac6b68 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-07-22",
+   "month": "2026-07",
+   "project": "discord-agent-vbi & agent-code-review",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Ba ngày thích nghi lứa mới",
+   "story": "Bot Discord và Phoenix cùng được sửa để phục vụ một cohort mới: đội không còn buộc vào role Discord, bước onboarding linh hoạt hơn.",
+   "evidence": {
+    "label": "PR #85–#88 của bot, #545–#547 của Phoenix (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-08-21",
+   "month": "2026-08",
+   "project": "bo-cui-chill-game",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Một game bổ củi để thở",
+   "story": "Game 3D Three.js, 60 commit: một dự án để thở giữa mùa bận.",
+   "evidence": {
+    "label": "Repo công khai",
+    "url": "https://github.com/OdinHoang03/bo-cui-chill-game"
+   }
+  },
+  {
+   "date": "2026-09-07",
+   "month": "2026-09",
+   "project": "acr-backend-rs",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Viết lại backend bằng Rust",
+   "story": "Cách strangler fig: chạy cùng schema Postgres, thay từng đoạn của backend cũ.",
+   "evidence": {
+    "label": "git acr-backend-rs@d143234 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-09-14",
+   "month": "2026-09",
+   "project": "aithucchien-season-2",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "AI Thực Chiến mùa 2",
+   "story": "Hạ tầng LiteLLM gateway và hướng dẫn cho vòng chung khảo; 104 pull request chỉ riêng repo này.",
+   "evidence": {
+    "label": "git aithucchien-season-2@02e811d (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-09-23",
+   "month": "2026-09",
+   "project": "thucchien.ai-docs",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Docs vòng 2 và Vertex AI",
+   "story": "Chuyển hướng dẫn sang Vertex AI qua API chuẩn OpenAI, thêm speech-to-text và Veo.",
+   "evidence": {
+    "label": "PR công khai #3",
+    "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/3"
+   }
+  },
+  {
+   "date": "2026-10-08",
+   "month": "2026-10",
+   "project": "litellm",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Một bản sửa gửi ngược lên upstream",
+   "story": "Sửa cách đếm base64 inline khi giữ ngân sách trong LiteLLM proxy.",
+   "evidence": {
+    "label": "PR công khai BerriAI/litellm #45281",
+    "url": "https://github.com/BerriAI/litellm/pull/45281"
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "month": "2026-10",
+   "project": "Foldy (work-tracker)",
+   "visibility": "private",
+   "kind": "foldy",
+   "title": "Foldy ra đời",
+   "story": "Task số 1 chạy ngày 26/10. Một trợ lý điều phối ghi lại mọi việc, và sau 52 ngày đã có 1.176 task.",
+   "evidence": {
+    "label": "Foldy task #1 (repo private; số liệu từ sổ task)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "month": "2026-10",
+   "project": "jobsurvey · resources-scheduling · floute · health-research · explainer-videos · logical-reasoning",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Một tuần sáu dự án mới",
+   "story": "Chỉ trong ba ngày nở ra tìm việc, lập lịch tài nguyên, bản đồ ngập Nhà Bè, nghiên cứu sức khoẻ, video giải thích và suy luận logic.",
+   "evidence": {
+    "label": "Commit đầu của 6 repo, 27–29/10 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "month": "2026-11",
+   "project": "system-design-journey",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Blog này bắt đầu",
+   "story": "Một ngày, mười pull request, 29 bài ba ngôn ngữ vi/en/zh.",
+   "evidence": {
+    "label": "PR công khai #1",
+    "url": "https://github.com/OdinHoang03/system-design-journey/pull/1"
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "month": "2026-11",
+   "project": "aitc-tournament",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Hệ thống thi đấu Bán kết AITC",
+   "story": "Go API và Vite/shadcn cho vòng bán kết; 188 pull request, trong đó 122 trong tháng 12.",
+   "evidence": {
+    "label": "git aitc-tournament@9eadb45 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "month": "2026-11",
+   "project": "r2-cluster",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Chăm sóc cụm 12 VM",
+   "story": "Quản lý cụm r2-vm01…12 bằng một repo cục bộ, không remote.",
+   "evidence": {
+    "label": "git r2-cluster@b35bc99 (repo local)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "month": "2026-11",
+   "project": "aicap-annotation-platform",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Nền tảng gán nhãn AICAP",
+   "story": "Backend, SPA và ops scripts nhập từ jumper vào một repo của OAI-Labs.",
+   "evidence": {
+    "label": "git aicap-annotation-platform@426060a (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "project": "life-sim · winmac-shell",
+   "visibility": "private",
+   "kind": "repo",
+   "title": "Cuối năm, lại chơi",
+   "story": "Mô phỏng cuộc sống chibi trên Vercel, rồi giao diện Windows kiểu macOS viết bằng Rust.",
+   "evidence": {
+    "label": "git life-sim@1287bb1, winmac-shell@a738990 (repo private)",
+    "url": null
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "month": "2026-12",
+   "project": "thucchien.ai-docs",
+   "visibility": "public",
+   "kind": "repo",
+   "title": "Hợp đồng API cho thi đấu đối kháng",
+   "story": "Tài liệu công khai khớp với hệ thống thi, từ task #950 đến #1005.",
+   "evidence": {
+    "label": "PR công khai #17–#19",
+    "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/17"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "month": "2026-12",
+   "project": "system-design-journey",
+   "visibility": "private",
+   "kind": "foldy",
+   "title": "Hôm nay: nhìn lại",
+   "story": "Task #1176 viết chính câu chuyện này.",
+   "evidence": {
+    "label": "Foldy task #1176",
+    "url": null
+   }
+  }
+ ]
+}
