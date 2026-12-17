@@ -652,7 +652,9 @@
    "visibility": "private",
    "kind": "repo",
    "month": "2024-08",
-   "id": "2024-08-27|gfi-tooling-be"
+   "id": "2024-08-27|gfi-tooling-be",
+   "image": "gfi-tooling",
+   "image_label": "GFI tooling · market chart + CEX flow rankings"
   },
   {
    "date": "2024-10-07",
