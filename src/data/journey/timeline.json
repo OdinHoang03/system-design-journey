@@ -24,8 +24,8 @@
     "2021-11",
     "2023-12"
    ],
-   "name": "Những dòng code đầu tiên",
-   "tone": "Từ trang web cá nhân đến đồ án nhóm đầu tiên"
+   "name": "Những dòng code thuở ban đầu",
+   "tone": "Từ trang web cá nhân nhỏ xíu đến đồ án nhóm đầu đời"
   },
   {
    "id": "web3-ai",
@@ -33,8 +33,8 @@
     "2024-01",
     "2025-08"
    ],
-   "name": "Học bằng cách làm thật",
-   "tone": "Startup, Web3, AI agent: ship thật cùng team"
+   "name": "Lớn lên qua những lần làm thật",
+   "tone": "Startup, Web3, AI agent — những ngày cùng team đưa sản phẩm chạy thật"
   },
   {
    "id": "thuc-chien",
@@ -42,8 +42,8 @@
     "2025-09",
     "2026-02"
    ],
-   "name": "AI Thực Chiến lên sóng",
-   "tone": "Gateway, tài liệu và hạ tầng cho cuộc thi"
+   "name": "Ngày AI Thực Chiến lên sóng",
+   "tone": "Dựng gateway, viết tài liệu và gánh hạ tầng cho cuộc thi"
   },
   {
    "id": "phoenix",
@@ -51,8 +51,8 @@
     "2026-03",
     "2026-09"
    ],
-   "name": "Phoenix và AI20K",
-   "tone": "Một nền tảng chấm bài, một con bot, hàng nghìn PR"
+   "name": "Mùa Phoenix và AI20K",
+   "tone": "Một nền tảng chấm bài, một con bot và hàng nghìn PR nối tiếp"
   },
   {
    "id": "foldy",
@@ -60,8 +60,8 @@
     "2026-10",
     "2026-12"
    ],
-   "name": "Foldy và những dự án mới",
-   "tone": "Một trợ lý điều phối, và nhiều dự án nở cùng lúc"
+   "name": "Foldy và mùa dự án nở rộ",
+   "tone": "Một trợ lý điều phối cùng hàng loạt dự án đua nhau bung nở"
   }
  ],
  "series": [
@@ -540,8 +540,8 @@
    "project": "ukaxg.github.io",
    "visibility": "public",
    "kind": "repo",
-   "title": "Dòng commit đầu tiên trên GitHub",
-   "story": "Trang web tĩnh, vài chục commit trong tháng đầu: lần đầu thấy chữ của mình hiện trên internet.",
+   "title": "Dòng commit đầu tiên ghim lên GitHub",
+   "story": "Một trang web tĩnh cùng vài chục commit gói trọn trong tháng đầu. Lần đầu thấy dòng chữ của mình hiện lên trên internet, niềm vui nhỏ mà khó quên.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/ukaxg.github.io"
@@ -553,8 +553,8 @@
    "project": "WinformFamilyTree",
    "visibility": "public",
    "kind": "repo",
-   "title": "Đồ án nhóm đầu tiên: phần mềm cây gia phả",
-   "story": "25 pull request trong ba tháng: học cách chia nhánh, review và gộp code với đồng đội.",
+   "title": "Đồ án nhóm đầu đời: phần mềm cây gia phả",
+   "story": "Ba tháng ròng rã với 25 pull request cho đồ án đầu tiên. Lần đầu học cách chia nhánh, review rồi gộp code cùng đồng đội.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/WinformFamilyTree"
@@ -566,8 +566,8 @@
    "project": "ShoGear",
    "visibility": "public",
    "kind": "repo",
-   "title": "Cửa hàng thương mại điện tử đầu tay",
-   "story": "Repo thương mại điện tử cùng server đi kèm: 91 commit cho một sản phẩm có cả frontend lẫn backend.",
+   "title": "Mở cửa hàng thương mại điện tử đầu tay",
+   "story": "Một repo thương mại điện tử đi kèm server riêng, đánh dấu 91 commit bền bỉ. Lần đầu tự tay ghép thành sản phẩm tròn trịa cả frontend lẫn backend.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/shogear"
@@ -579,8 +579,8 @@
    "project": "Eye-tracking & truy xuất ảnh",
    "visibility": "public",
    "kind": "repo",
-   "title": "Tháng thử nghiệm: 112 commit",
-   "story": "Eye-tracking, tìm ảnh, n-gram: tháng nhiều thí nghiệm nhất trước khi vào làm dự án thật.",
+   "title": "Tháng của những phép thử: 112 commit",
+   "story": "Từ eye-tracking, tìm ảnh đến n-gram, ý tưởng nào lóe lên cũng mang ra thử nghiệm. Tháng nhiều thí nghiệm nhất khép lại ngay trước khi bước vào làm dự án thật.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/eyetracking"
@@ -592,8 +592,8 @@
    "project": "Numerology",
    "visibility": "public",
    "kind": "repo",
-   "title": "Một app nhỏ, cả frontend lẫn server",
-   "story": "Dự án cá nhân có hẳn một repo frontend và một repo server riêng.",
+   "title": "Một app nhỏ, tách riêng frontend và server",
+   "story": "Dự án cá nhân nhỏ thôi nhưng đã ra dáng bài bản hẳn. Tách rạch ròi thành một repo frontend và một repo server riêng.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/numerology"
@@ -605,8 +605,8 @@
    "project": "dexbox & pw-server",
    "visibility": "private",
    "kind": "repo",
-   "title": "Tháng có 58 pull request",
-   "story": "Hai dự án cá nhân private chạy song song, mỗi thay đổi một PR: thói quen làm việc theo nhánh bắt đầu từ đây.",
+   "title": "Vào nếp làm việc với 58 pull request",
+   "story": "Hai dự án cá nhân private chạy song song, cứ mỗi thay đổi lại mở hẳn một PR tử tế. Thói quen làm việc theo nhánh cũng bắt đầu bền bỉ từ tháng này.",
    "evidence": {
     "label": "GitHub PR #1 của dexbox (repo private)",
     "url": null
@@ -618,8 +618,8 @@
    "project": "Rewrite-GFI & Crypto-Panic-Telegram",
    "visibility": "private",
    "kind": "repo",
-   "title": "Tháng 8/2024: 107 pull request",
-   "story": "Viết lại một sản phẩm cũ và dựng bot Telegram tin tức crypto trong cùng một tháng; lần đầu làm việc trong org OAI-Labs.",
+   "title": "Tháng 8/2024 bùng nổ: 107 pull request",
+   "story": "Vừa viết lại một sản phẩm cũ, vừa dựng bot Telegram tin tức crypto ngay trong cùng một tháng. Đây cũng là lần đầu bước vào làm việc trong org OAI-Labs.",
    "evidence": {
     "label": "PR trong OAI-Labs (repo private)",
     "url": null
@@ -631,8 +631,8 @@
    "project": "openedu-ai-core",
    "visibility": "public",
    "kind": "repo",
-   "title": "Bắt đầu OpenEdu AI Core",
-   "story": "Pull request đầu tiên của dự án AI cho nền tảng giáo dục; về sau là repo nhiều commit nhất của hành trình: 701 commit.",
+   "title": "Đặt viên gạch đầu cho OpenEdu AI Core",
+   "story": "Pull request đầu tiên mở màn cho dự án AI của nền tảng giáo dục. Chẳng ngờ đây về sau lại trở thành repo nhiều commit nhất cả hành trình với 701 commit.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/Openedu-project/openedu-ai-core"
@@ -644,8 +644,8 @@
    "project": "pluton-core",
    "visibility": "public",
    "kind": "repo",
-   "title": "Sang thế giới Web3 và AI agent",
-   "story": "Cùng lúc làm OpenEdu và lõi agent cho PlutonAi (78 commit ở repo này); tháng 1/2025 cả hành trình đạt đỉnh 210 commit công khai.",
+   "title": "Chạm ngõ Web3 và thế giới AI agent",
+   "story": "Vừa giữ nhịp cho OpenEdu, vừa dựng lõi agent cho PlutonAi với 78 commit ở repo này. Tháng 1/2025 ấy cũng ghi nhận đỉnh 210 commit công khai của cả hành trình.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/PlutonAi-HQ/pluton-core"
@@ -657,8 +657,8 @@
    "project": "openedu-ai-core",
    "visibility": "public",
    "kind": "repo",
-   "title": "Tháng 4/2025: 101 pull request",
-   "story": "Hai dự án AI agent chạy chung (68 PR cho OpenEdu, 31 cho dự án agent thứ hai). Tháng bận nhất trước thời kỳ Phoenix.",
+   "title": "Tháng 4/2025 quay cuồng với 101 pull request",
+   "story": "Hai dự án AI agent cùng chạy song song với 68 PR cho OpenEdu và 31 cho dự án agent thứ hai. Đó là tháng bận rộn nhất trước khi bước vào thời kỳ Phoenix.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/Openedu-project/openedu-ai-core"
@@ -670,8 +670,8 @@
    "project": "ansible-litellm-proxy",
    "visibility": "public",
    "kind": "repo",
-   "title": "Cổng AI đầu tiên cho thực chiến",
-   "story": "Ansible dựng LiteLLM proxy: một cửa duy nhất để các đội gọi model.",
+   "title": "Mở cổng AI đầu tiên cho mùa thực chiến",
+   "story": "Dùng Ansible dựng lên LiteLLM proxy để làm một cửa duy nhất. Từ đây, các đội thi có một lối đi gọn gàng để gọi model.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/ansible-litellm-proxy"
@@ -683,8 +683,8 @@
    "project": "thucchien.ai-docs",
    "visibility": "public",
    "kind": "repo",
-   "title": "Tài liệu thucchien.ai ra đời",
-   "story": "Trang docs công khai cho cuộc thi AI Thực Chiến, 223 commit tính đến nay.",
+   "title": "Trang tài liệu thucchien.ai ra đời",
+   "story": "Trang docs công khai cho cuộc thi AI Thực Chiến chính thức lên sóng. Tỉ mỉ bồi đắp qua từng ngày, tính đến nay đã chạm mốc 223 commit.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs"
@@ -696,8 +696,8 @@
    "project": "xfmr-zem",
    "visibility": "public",
    "kind": "repo",
-   "title": "Framework dữ liệu cho pipeline",
-   "story": "Gom ZenML, NeMo Curator và DataJuicer thành một khung xử lý dữ liệu đa lĩnh vực.",
+   "title": "Dựng framework dữ liệu cho pipeline",
+   "story": "Gom ZenML, NeMo Curator và DataJuicer về chung một mái nhà. Thành quả là một khung xử lý dữ liệu đa lĩnh vực gọn ghẽ.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/xfmr-zem"
@@ -709,8 +709,8 @@
    "project": "discord-agent-vbi",
    "visibility": "private",
    "kind": "repo",
-   "title": "Con bot quản trị Discord",
-   "story": "Bot với admin API và MCP server cho cộng đồng học viên: 777 commit sau chín tháng.",
+   "title": "Con bot quản trị cho cộng đồng Discord",
+   "story": "Một con bot mang cả admin API lẫn MCP server để chăm lo cho cộng đồng học viên. Chín tháng đồng hành bền bỉ gói gọn trong con số đẹp: 777 commit.",
    "evidence": {
     "label": "git discord-agent-vbi@e68c920 (repo private)",
     "url": null
@@ -722,8 +722,8 @@
    "project": "agent-code-review (Phoenix)",
    "visibility": "private",
    "kind": "repo",
-   "title": "Phoenix: commit đầu tiên",
-   "story": "Nền tảng AI20K chấm bài bằng agent. Từ đây đến cuối năm là hơn 5.000 commit trên mọi nhánh và hơn 1.100 pull request.",
+   "title": "Phoenix cất cánh từ commit đầu tiên",
+   "story": "Nền tảng AI20K chấm bài bằng agent bắt đầu từ khoảnh khắc này. Từ đó đến cuối năm là chặng đường miệt mài với hơn 5.000 commit trên mọi nhánh và hơn 1.100 pull request.",
    "evidence": {
     "label": "git agent-code-review@5c3f3fad (repo private)",
     "url": null
@@ -735,8 +735,8 @@
    "project": "vibe-flow",
    "visibility": "public",
    "kind": "repo",
-   "title": "Tự làm công cụ cho chính mình",
-   "story": "Plugin điều phối nhiều agent theo làn sóng; sau đó gửi pull request đưa vào danh sách plugin cộng đồng.",
+   "title": "Tự rèn công cụ cho chính mình",
+   "story": "Viết riêng một plugin điều phối nhiều agent chạy theo từng làn sóng. Làm xong lại hào hứng gửi pull request đưa vào danh sách plugin cộng đồng.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/vibe-flow"
@@ -748,8 +748,8 @@
    "project": "agent-code-review",
    "visibility": "private",
    "kind": "repo",
-   "title": "Phân quyền cho cả nền tảng",
-   "story": "RBAC bằng Casbin, trang quản trị người dùng và cohort: Phoenix trưởng thành từ công cụ thành nền tảng.",
+   "title": "Dựng lớp phân quyền cho cả nền tảng",
+   "story": "Thêm RBAC bằng Casbin cùng trang quản trị người dùng và cohort. Từ lúc ấy, Phoenix thực sự trưởng thành, thoát vỏ công cụ để thành một nền tảng đúng nghĩa.",
    "evidence": {
     "label": "PR OAI-24 đến OAI-35 (repo private)",
     "url": null
@@ -761,8 +761,8 @@
    "project": "demo-day-frontend",
    "visibility": "private",
    "kind": "repo",
-   "title": "Mặt tiền Demo Day",
-   "story": "Frontend Next.js cho ngày trình diễn của các đội.",
+   "title": "Dựng mặt tiền cho ngày Demo Day",
+   "story": "Một trang frontend Next.js được dựng riêng cho ngày trình diễn của các đội. Gọn gàng, sáng sủa để mỗi sản phẩm đều có sân khấu ra mắt xứng đáng.",
    "evidence": {
     "label": "git demo-day-frontend@eac6b68 (repo private)",
     "url": null
@@ -774,8 +774,8 @@
    "project": "discord-agent-vbi & agent-code-review",
    "visibility": "private",
    "kind": "repo",
-   "title": "Ba ngày thích nghi lứa mới",
-   "story": "Bot Discord và Phoenix cùng được sửa để phục vụ một cohort mới: đội không còn buộc vào role Discord, bước onboarding linh hoạt hơn.",
+   "title": "Ba ngày xoay trục đón lứa mới",
+   "story": "Cả bot Discord lẫn Phoenix cùng được chỉnh lại để phục vụ một cohort mới. Các đội không còn bị buộc vào role Discord, giúp bước onboarding nhẹ nhàng và linh hoạt hơn.",
    "evidence": {
     "label": "PR #85–#88 của bot, #545–#547 của Phoenix (repo private)",
     "url": null
@@ -787,8 +787,8 @@
    "project": "bo-cui-chill-game",
    "visibility": "public",
    "kind": "repo",
-   "title": "Một game bổ củi để thở",
-   "story": "Game 3D Three.js, 60 commit: một dự án để thở giữa mùa bận.",
+   "title": "Rẽ ngang làm game bổ củi để thở",
+   "story": "Giữa mùa bận dồn dập, tự thưởng một góc vui nho nhỏ với tựa game 3D Three.js. 60 commit nhẹ tênh như một quãng nghỉ để lấy lại hơi.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/bo-cui-chill-game"
@@ -800,8 +800,8 @@
    "project": "acr-backend-rs",
    "visibility": "private",
    "kind": "repo",
-   "title": "Viết lại backend bằng Rust",
-   "story": "Cách strangler fig: chạy cùng schema Postgres, thay từng đoạn của backend cũ.",
+   "title": "Thay dần lõi backend bằng Rust",
+   "story": "Chọn lối đi strangler fig đầy kiên nhẫn: chạy cùng schema Postgres rồi thay từng đoạn của backend cũ. Từng mảng Rust lặng lẽ thế chỗ mà không làm đứt nhịp vận hành.",
    "evidence": {
     "label": "git acr-backend-rs@d143234 (repo private)",
     "url": null
@@ -813,8 +813,8 @@
    "project": "aithucchien-season-2",
    "visibility": "private",
    "kind": "repo",
-   "title": "AI Thực Chiến mùa 2",
-   "story": "Hạ tầng LiteLLM gateway và hướng dẫn cho vòng chung khảo; 104 pull request chỉ riêng repo này.",
+   "title": "Trở lại với AI Thực Chiến mùa 2",
+   "story": "Dựng hạ tầng LiteLLM gateway cùng bộ hướng dẫn cho vòng chung khảo. Riêng repo này đã gom trọn 104 pull request.",
    "evidence": {
     "label": "git aithucchien-season-2@02e811d (repo private)",
     "url": null
@@ -826,8 +826,8 @@
    "project": "thucchien.ai-docs",
    "visibility": "public",
    "kind": "repo",
-   "title": "Docs vòng 2 và Vertex AI",
-   "story": "Chuyển hướng dẫn sang Vertex AI qua API chuẩn OpenAI, thêm speech-to-text và Veo.",
+   "title": "Cập nhật docs vòng 2 sang Vertex AI",
+   "story": "Chuyển hướng dẫn sang Vertex AI qua API chuẩn OpenAI để mọi thứ trơn tru hơn. Bộ tài liệu cũng kịp mở rộng thêm cả speech-to-text và Veo.",
    "evidence": {
     "label": "PR công khai #3",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/3"
@@ -839,8 +839,8 @@
    "project": "litellm",
    "visibility": "public",
    "kind": "repo",
-   "title": "Một bản sửa gửi ngược lên upstream",
-   "story": "Sửa cách đếm base64 inline khi giữ ngân sách trong LiteLLM proxy.",
+   "title": "Gửi ngược một bản sửa lên upstream",
+   "story": "Sửa lại cách đếm base64 inline lúc giữ ngân sách trong LiteLLM proxy. Cảm giác gửi ngược bản vá lên upstream lúc nào cũng mang một niềm vui rất riêng.",
    "evidence": {
     "label": "PR công khai BerriAI/litellm #45281",
     "url": "https://github.com/BerriAI/litellm/pull/45281"
@@ -852,8 +852,8 @@
    "project": "Foldy (work-tracker)",
    "visibility": "private",
    "kind": "foldy",
-   "title": "Foldy ra đời",
-   "story": "Task số 1 chạy ngày 26/10. Một trợ lý điều phối ghi lại mọi việc, và sau 52 ngày đã có 1.176 task.",
+   "title": "Ngày Foldy chính thức ra đời",
+   "story": "Task số 1 chạy vào ngày 26/10, mở màn cho một trợ lý điều phối lặng lẽ ghi lại mọi đầu việc. Mới đó 52 ngày trôi qua mà sổ tay đã dày lên 1.176 task.",
    "evidence": {
     "label": "Foldy task #1 (repo private; số liệu từ sổ task)",
     "url": null
@@ -865,8 +865,8 @@
    "project": "jobsurvey · resources-scheduling · floute · health-research · explainer-videos · logical-reasoning",
    "visibility": "private",
    "kind": "repo",
-   "title": "Một tuần sáu dự án mới",
-   "story": "Chỉ trong ba ngày nở ra tìm việc, lập lịch tài nguyên, bản đồ ngập Nhà Bè, nghiên cứu sức khoẻ, video giải thích và suy luận logic.",
+   "title": "Một tuần rộn ràng sáu dự án mới",
+   "story": "Chỉ trong ba ngày mà ý tưởng nở rộ liên tiếp: tìm việc, lập lịch tài nguyên, bản đồ ngập Nhà Bè, nghiên cứu sức khoẻ, video giải thích và suy luận logic. Mấy hôm ấy như thể mở van cho bao nhiêu ấp ủ cùng ùa ra.",
    "evidence": {
     "label": "Commit đầu của 6 repo, 27–29/10 (repo private)",
     "url": null
@@ -878,8 +878,8 @@
    "project": "system-design-journey",
    "visibility": "public",
    "kind": "repo",
-   "title": "Blog này bắt đầu",
-   "story": "Một ngày, mười pull request, 29 bài ba ngôn ngữ vi/en/zh.",
+   "title": "Ngày góc blog này bắt đầu",
+   "story": "Trọn một ngày cặm cụi với mười pull request để dựng nên ngôi nhà nhỏ này. 29 bài viết cùng lúc lên sóng bằng đủ ba ngôn ngữ vi/en/zh.",
    "evidence": {
     "label": "PR công khai #1",
     "url": "https://github.com/OdinHoang03/system-design-journey/pull/1"
@@ -891,8 +891,8 @@
    "project": "aitc-tournament",
    "visibility": "private",
    "kind": "repo",
-   "title": "Hệ thống thi đấu Bán kết AITC",
-   "story": "Go API và Vite/shadcn cho vòng bán kết; 188 pull request, trong đó 122 trong tháng 12.",
+   "title": "Dựng hệ thống thi đấu Bán kết AITC",
+   "story": "Ghép Go API với Vite/shadcn để dựng trọn hệ thống cho vòng bán kết. Nhịp làm việc dồn dập kéo lên tới 188 pull request, trong đó riêng tháng 12 đã chiếm 122.",
    "evidence": {
     "label": "git aitc-tournament@9eadb45 (repo private)",
     "url": null
@@ -904,8 +904,8 @@
    "project": "r2-cluster",
    "visibility": "private",
    "kind": "repo",
-   "title": "Chăm sóc cụm 12 VM",
-   "story": "Quản lý cụm r2-vm01…12 bằng một repo cục bộ, không remote.",
+   "title": "Âm thầm chăm sóc cụm 12 VM",
+   "story": "Quản lý cả cụm r2-vm01…12 bằng một repo cục bộ nằm gọn trên máy, chẳng có remote. Việc hậu trường lặng lẽ nhưng lúc nào cũng cần đôi tay tỉ mỉ.",
    "evidence": {
     "label": "git r2-cluster@b35bc99 (repo local)",
     "url": null
@@ -917,8 +917,8 @@
    "project": "aicap-annotation-platform",
    "visibility": "private",
    "kind": "repo",
-   "title": "Nền tảng gán nhãn AICAP",
-   "story": "Backend, SPA và ops scripts nhập từ jumper vào một repo của OAI-Labs.",
+   "title": "Gom nền tảng gán nhãn AICAP về một mối",
+   "story": "Đưa toàn bộ backend, SPA và ops scripts từ jumper nhập về chung một repo của OAI-Labs. Những mảnh rời rạc cuối cùng cũng có một chỗ đứng ngăn nắp.",
    "evidence": {
     "label": "git aicap-annotation-platform@426060a (repo private)",
     "url": null
@@ -930,8 +930,8 @@
    "project": "life-sim · winmac-shell",
    "visibility": "private",
    "kind": "repo",
-   "title": "Cuối năm, lại chơi",
-   "story": "Mô phỏng cuộc sống chibi trên Vercel, rồi giao diện Windows kiểu macOS viết bằng Rust.",
+   "title": "Cuối năm, lại thả lỏng để nghịch code",
+   "story": "Hết làm mô phỏng cuộc sống chibi trên Vercel, lại quay sang viết giao diện Windows kiểu macOS bằng Rust. Đi qua cả năm dài bận rộn, vẫn còn nguyên cái thú nghịch đồ chơi như thuở đầu.",
    "evidence": {
     "label": "git life-sim@1287bb1, winmac-shell@a738990 (repo private)",
     "url": null
@@ -943,8 +943,8 @@
    "project": "thucchien.ai-docs",
    "visibility": "public",
    "kind": "repo",
-   "title": "Hợp đồng API cho thi đấu đối kháng",
-   "story": "Tài liệu công khai khớp với hệ thống thi, từ task #950 đến #1005.",
+   "title": "Chốt hợp đồng API cho thi đấu đối kháng",
+   "story": "Căn chỉnh bộ tài liệu công khai sao cho khớp từng chi tiết với hệ thống thi. Một chặng rà soát tỉ mỉ kéo dài từ task #950 đến #1005.",
    "evidence": {
     "label": "PR công khai #17–#19",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/17"
@@ -956,8 +956,8 @@
    "project": "system-design-journey",
    "visibility": "private",
    "kind": "foldy",
-   "title": "Hôm nay: nhìn lại",
-   "story": "Task #1176 viết chính câu chuyện này.",
+   "title": "Hôm nay, dừng một nhịp để nhìn lại",
+   "story": "Chính task #1176 đã viết nên câu chuyện này. Khép lại một chặng dài bằng phút giây lặng lẽ ngắm những dấu chân mình đã đi qua.",
    "evidence": {
     "label": "Foldy task #1176",
     "url": null

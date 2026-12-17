@@ -50,7 +50,7 @@ function card(m) {
 
 export function storyHtml(data, opts = {}) {
   const t = data.totals;
-  const tiles = [[fmt(t.public_commits), 'commit công khai'], [fmt(t.pull_requests), 'pull request'], [fmt(t.foldy_tasks), 'task Foldy trong 52 ngày'], ['5', 'chặng đường']];
+  const tiles = [[fmt(t.public_commits), 'commit công khai'], [fmt(t.pull_requests), 'pull request'], [fmt(t.foldy_tasks), 'task trên Foldy trong 52 ngày'], ['5', 'chặng đường đã qua']];
   const phases = data.phases.map((p, i) => {
     const ms = data.milestones.filter((m) => m.month >= p.range[0] && m.month <= p.range[1]);
     return `<section class="jr-phase" id="${p.id}"><header class="jr-reveal"><span class="jr-no">Chặng ${i + 1}</span><h2>${esc(p.name)}</h2><p>${esc(p.tone)}</p></header>` +
@@ -58,14 +58,14 @@ export function storyHtml(data, opts = {}) {
       (p.id === 'foldy' ? foldyChart(data.foldy_by_project) : '') + `</section>`;
   }).join('');
   return `<div class="jr">
-<header class="jr-hero"><div class="jr-wrap"><p class="jr-eyebrow">Nhìn lại 2021 – 2026</p><h1>Hơn hai năm, từ <i>commit</i> đầu tiên đến Foldy</h1>
-<p class="jr-lead">Một dev, vài chục repo, và những mùa bận rộn nối nhau. Cuộn xuống để đi lại từng cột mốc.</p>
+<header class="jr-hero"><div class="jr-wrap"><p class="jr-eyebrow">Ngoảnh lại 2021 – 2026</p><h1>Hơn hai năm, từ dòng <i>commit</i> đầu tiên đến Foldy</h1>
+<p class="jr-lead">Một dev, vài chục repo và những mùa bận rộn nối dài. Cuộn xuống để lần lại từng cột mốc.</p>
 <div class="jr-tiles">${tiles.map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>
-${opts.blogHref ? `<a class="button button--secondary button--lg" href="${esc(opts.blogHref)}">Đọc bản kể chuyện</a>` : ''}</div></header>
+${opts.blogHref ? `<a class="button button--secondary button--lg" href="${esc(opts.blogHref)}">Đọc theo mạch chuyện</a>` : ''}</div></header>
 <main class="jr-wrap">
-<section class="jr-sec jr-reveal"><h2>Nhịp làm việc theo tháng</h2><p class="jr-muted">Mỗi cặp cột là một tháng. Tháng nào cột commit trống chỉ có nghĩa là không có commit công khai: commit trong repo private không hiện ở đây, còn số PR thì có.</p>${monthChart(data.series)}</section>
+<section class="jr-sec jr-reveal"><h2>Nhịp làm việc qua từng tháng</h2><p class="jr-muted">Mỗi cặp cột là một tháng. Cột commit trống chỉ là tháng đó không có commit công khai — commit trong repo private không hiện ở đây, còn số PR thì vẫn có.</p>${monthChart(data.series)}</section>
 ${phases}
-<section class="jr-sec jr-reveal jr-end"><h2>Và bây giờ</h2><p>Hôm nay là ${dateVi(data.generated)}. Foldy đang giữ sổ cho mọi việc, hàng chục repo cùng chạy, và vẫn còn chỗ cho dự án kế tiếp.</p>
+<section class="jr-sec jr-reveal jr-end"><h2>Còn bây giờ</h2><p>Hôm nay là ${dateVi(data.generated)}. Foldy đang giữ sổ cho mọi đầu việc, hàng chục repo cùng chạy đều, và vẫn còn chỗ cho dự án kế tiếp.</p>
 <p class="jr-muted">Nguồn: ${esc(data.scope)}. ${esc(data.privacy)}</p></section>
 </main></div>`;
 }
