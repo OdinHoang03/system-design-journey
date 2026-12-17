@@ -546,7 +546,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/ukaxg.github.io"
    },
-   "id": "2021-11-08|ukaxg.github.io"
+   "id": "2021-11-08|ukaxg.github.io",
+   "image": "ukaxg",
+   "site": "https://odinhoang03.github.io/ukaxg.github.io/"
   },
   {
    "date": "2023-04-04",
@@ -574,7 +576,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/shogear"
    },
-   "id": "2023-09-30|ShoGear"
+   "id": "2023-09-30|ShoGear",
+   "image": "shogear",
+   "site": "https://shogear.vercel.app/"
   },
   {
    "date": "2024-01-02",
@@ -588,7 +592,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/eyetracking"
    },
-   "id": "2024-01-02|Eye-tracking & truy xuất ảnh"
+   "id": "2024-01-02|Eye-tracking & truy xuất ảnh",
+   "image": "eyetracking",
+   "site": "https://eyetracking-ruddy.vercel.app/"
   },
   {
    "date": "2024-02-05",
@@ -602,7 +608,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/numerology"
    },
-   "id": "2024-02-05|Numerology"
+   "id": "2024-02-05|Numerology",
+   "image": "numerology",
+   "site": "https://thansohoconline.vercel.app/"
   },
   {
    "date": "2024-05-13",
@@ -644,7 +652,9 @@
    "visibility": "private",
    "kind": "repo",
    "month": "2024-08",
-   "id": "2024-08-27|gfi-tooling-be"
+   "id": "2024-08-27|gfi-tooling-be",
+   "image": "gfi-tooling",
+   "image_label": "GFI tooling · market chart + CEX flow rankings"
   },
   {
    "date": "2024-10-07",
@@ -658,7 +668,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/Openedu-project/openedu-ai-core"
    },
-   "id": "2024-10-07|openedu-ai-core"
+   "id": "2024-10-07|openedu-ai-core",
+   "image": "openedu-agent",
+   "image_label": "OpenEdu · AI Agent (account name masked)"
   },
   {
    "date": "2025-01-15",
@@ -742,7 +754,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs"
    },
-   "id": "2025-09-17|thucchien.ai-docs"
+   "id": "2025-09-17|thucchien.ai-docs",
+   "image": "docs",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-01-29",
@@ -756,7 +770,9 @@
     "label": "Repo công khai (số liệu người đóng góp từ GitHub)",
     "url": "https://github.com/OAI-Labs/xfmr-zem"
    },
-   "id": "2026-01-29|xfmr-zem"
+   "id": "2026-01-29|xfmr-zem",
+   "image": "zem",
+   "site": "https://zem.note.transformerlabs.ai/"
   },
   {
    "date": "2026-03-10",
@@ -784,7 +800,9 @@
     "label": "git agent-code-review@5c3f3fad (repo private)",
     "url": null
    },
-   "id": "2026-03-12|agent-code-review (Phoenix)"
+   "id": "2026-03-12|agent-code-review (Phoenix)",
+   "image": "phoenix",
+   "image_label": "Phoenix · onboarding"
   },
   {
    "date": "2026-04-23",
@@ -798,7 +816,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OAI-Labs/vibe-flow"
    },
-   "id": "2026-04-23|vibe-flow"
+   "id": "2026-04-23|vibe-flow",
+   "image": "vibeflow",
+   "site": "https://oai-labs.github.io/vibe-flow/"
   },
   {
    "date": "2026-05-09",
@@ -854,7 +874,9 @@
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/bo-cui-chill-game"
    },
-   "id": "2026-08-21|bo-cui-chill-game"
+   "id": "2026-08-21|bo-cui-chill-game",
+   "image": "bocui",
+   "site": "https://odinhoang03.github.io/bo-cui-chill-game/"
   },
   {
    "date": "2026-09-07",
@@ -882,7 +904,8 @@
     "label": "git aithucchien-season-2@02e811d (repo private)",
     "url": null
    },
-   "id": "2026-09-14|aithucchien-season-2"
+   "id": "2026-09-14|aithucchien-season-2",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-09-23",
@@ -896,7 +919,8 @@
     "label": "PR công khai #3",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/3"
    },
-   "id": "2026-09-23|thucchien.ai-docs"
+   "id": "2026-09-23|thucchien.ai-docs",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-10-08",
@@ -952,7 +976,9 @@
     "label": "PR công khai #1",
     "url": "https://github.com/OdinHoang03/system-design-journey/pull/1"
    },
-   "id": "2026-11-02|system-design-journey"
+   "id": "2026-11-02|system-design-journey",
+   "image": "sdj",
+   "site": "https://odinhoang03.github.io/system-design-journey/"
   },
   {
    "date": "2026-11-07",
@@ -966,7 +992,16 @@
     "label": "git aitc-tournament@9eadb45 (repo private)",
     "url": null
    },
-   "id": "2026-11-07|aitc-tournament"
+   "id": "2026-11-07|aitc-tournament",
+   "image": "aitc-live",
+   "image_label": "AITC semifinal · live scoreboard (VTV2)",
+   "extra_images": [
+    {
+     "image": "aitc-question",
+     "image_label": "AITC semifinal · live question (VTV2)"
+    }
+   ],
+   "site_note": ""
   },
   {
    "date": "2026-11-10",
@@ -975,12 +1010,14 @@
    "visibility": "private",
    "kind": "repo",
    "title": "Âm thầm chăm sóc cụm 12 VM",
-   "story": "Quản lý cả cụm r2-vm01…12 bằng một repo cục bộ nằm gọn trên máy, chẳng có remote. Việc hậu trường lặng lẽ nhưng lúc nào cũng cần đôi tay tỉ mỉ.",
+   "story": "Quản lý cả cụm r2-vm01…12 bằng một repo cục bộ nằm gọn trên máy, chẳng có remote. Việc hậu trường lặng lẽ nhưng lúc nào cũng cần đôi tay tỉ mỉ. Cụm gồm 12 VM GPU, có bảng Grafana theo dõi GPU-giờ, VRAM, nhiệt độ và công suất (đã che tên đội và máy).",
    "evidence": {
     "label": "git r2-cluster@b35bc99 (repo local)",
     "url": null
    },
-   "id": "2026-11-10|r2-cluster"
+   "id": "2026-11-10|r2-cluster",
+   "image": "gpu-cluster",
+   "image_label": "GPU cluster · Grafana (team names masked)"
   },
   {
    "date": "2026-11-16",
@@ -1022,7 +1059,8 @@
     "label": "PR công khai #17–#19",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/17"
    },
-   "id": "2026-12-05|thucchien.ai-docs"
+   "id": "2026-12-05|thucchien.ai-docs",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-12-17",
@@ -1163,5 +1201,31 @@
     "prs": 0
    }
   ]
- }
+ },
+ "gallery": [
+  {
+   "id": "webdev",
+   "image": "webdev",
+   "site": "https://webdev-alpha-sepia.vercel.app/",
+   "year": "2023",
+   "name": "webdev",
+   "caption": "Một trang giỏ hàng thử nghiệm với danh sách sản phẩm."
+  },
+  {
+   "id": "randomwinner",
+   "image": "randomwinner",
+   "site": "https://random-winner-game-sage-omega.vercel.app/",
+   "year": "2024",
+   "name": "random-winner-game",
+   "caption": "Trò chọn người thắng ngẫu nhiên, nối với ví Web3."
+  },
+  {
+   "id": "veline",
+   "image": "veline",
+   "site": "https://veline.vercel.app/",
+   "year": "2024",
+   "name": "veline",
+   "caption": "Trang giới thiệu một ứng dụng tài chính, nền tối và chữ gradient."
+  }
+ ]
 }

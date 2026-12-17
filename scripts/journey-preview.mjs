@@ -19,5 +19,5 @@ const fonts = ['latin', 'vietnamese'].map((s, i) => [
 ].join('')).join('');
 const out = process.argv[2] || 'out/story-preview.html';
 const d = localize(data, i18n, lang);
-writeFileSync(out, `<!doctype html><html lang="${lang === 'zh' ? 'zh-Hans' : lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${d.ui.page_title}</title><style>${fonts}body{margin:0;background:#1f7a6d}${css}</style></head><body>${storyHtml(d)}<script>${enhanceSource}</script></body></html>`);
+writeFileSync(out, `<!doctype html><html lang="${lang === 'zh' ? 'zh-Hans' : lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${d.ui.page_title}</title><style>${fonts}body{margin:0;background:#1f7a6d}${css}</style></head><body>${storyHtml(d, {img: (n) => `data:image/jpeg;base64,${readFileSync(new URL(`../static/img/journey/${n}.jpg`, import.meta.url)).toString('base64')}`})}<script>${enhanceSource}</script></body></html>`);
 console.log('wrote', out);

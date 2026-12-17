@@ -61,7 +61,11 @@
    "best_viewed": "Xem tốt trên mọi trình duyệt",
    "back_top": "↑ về đầu trang",
    "new_badge": "MỚI!",
-   "made": "Làm bằng tay, với rất nhiều commit và một chút hoài niệm."
+   "made": "Làm bằng tay, với rất nhiều commit và một chút hoài niệm.",
+   "visit": "Mở trang",
+   "gallery_title": "Những trang web nhỏ dọc đường",
+   "gallery_desc": "Ảnh chụp lại các trang còn sống trên mạng. Bấm vào ảnh để mở trang thật.",
+   "shot_alt": "Ảnh chụp trang web"
   }
  },
  "en": {
@@ -126,7 +130,11 @@
    "best_viewed": "Best viewed in any browser",
    "back_top": "↑ back to top",
    "new_badge": "NEW!",
-   "made": "Handmade, with a lot of commits and a little nostalgia."
+   "made": "Handmade, with a lot of commits and a little nostalgia.",
+   "visit": "Open site",
+   "gallery_title": "Little websites along the way",
+   "gallery_desc": "Fresh screenshots of the sites still alive online. Click a shot to open the real page.",
+   "shot_alt": "Website screenshot"
   },
   "scope": "GitHub OdinHoang03 (public commits; public and private PR counts), Foldy tasks #1–#1176, repos on vm-stag",
   "privacy": "No secrets, learner data, or team data. Private repos are referenced by project name only; their evidence is a Foldy task ID or a short commit hash, with no links.",
@@ -323,7 +331,7 @@
    },
    {
     "title": "Quietly tending a cluster of 12 VMs",
-    "story": "Managed the whole r2-vm01…12 cluster from a single local repo sitting on disk, with no remote at all. Unseen backstage work, yet it always asks for a careful hand.",
+    "story": "Managed the whole r2-vm01…12 cluster from a single local repo sitting on disk, with no remote at all. Unseen backstage work, yet it always asks for a careful hand. The cluster is 12 GPU VMs with a Grafana board tracking GPU-hours, VRAM, temperature and power (team and host names masked).",
     "evidence_label": "git r2-cluster@b35bc99 (local repo)",
     "id": "2026-11-10|r2-cluster"
    },
@@ -368,6 +376,20 @@
     "title": "Taking on OpenEdu AI's hardest infrastructure",
     "story": "The admin took on the toughest infrastructure of OpenEdu AI: Elastic Stack and a Ray Cluster, from January to August 2025, with 238 commits in a private repo and two configuration pull requests in March. The system had by then attracted more than 100,000 users (figure provided by the admin).",
     "evidence_label": "Repo Openedu-teams/openedu-ai-infra (private repo): 238 commits by admin"
+   }
+  ],
+  "gallery": [
+   {
+    "id": "webdev",
+    "caption": "An experimental shopping-cart page with a product list."
+   },
+   {
+    "id": "randomwinner",
+    "caption": "A random-winner lottery game wired to a Web3 wallet."
+   },
+   {
+    "id": "veline",
+    "caption": "A landing page for a finance app, dark background and gradient headline."
    }
   ]
  },
@@ -433,7 +455,11 @@
    "best_viewed": "任意浏览器均可流畅浏览",
    "back_top": "↑ 回到顶部",
    "new_badge": "新！",
-   "made": "纯手工打造，满是 commit，也带着一点怀旧。"
+   "made": "纯手工打造，满是 commit，也带着一点怀旧。",
+   "visit": "打开网站",
+   "gallery_title": "沿途的小网站",
+   "gallery_desc": "仍在线上运行的网站的最新截图。点击截图即可打开真实页面。",
+   "shot_alt": "网站截图"
   },
   "scope": "GitHub OdinHoang03（公开 commit，以及公开与私有 PR 计数）、Foldy 任务 #1–#1176、vm-stag 上的仓库",
   "privacy": "不包含任何密钥、学员或参赛队伍数据。私有仓库仅提及项目名称；对应依据仅为 Foldy 任务编号或简短 commit 哈希，不附链接。",
@@ -630,7 +656,7 @@
    },
    {
     "title": "默默照看 12 台 VM 集群",
-    "story": "用一个安静躺在本地、没有 remote 的仓库，打理着整组 r2-vm01…12 集群。幕后的活儿总是不声不响，却一刻也少不了细心照料。",
+    "story": "用一个安静躺在本地、没有 remote 的仓库，打理着整组 r2-vm01…12 集群。幕后的活儿总是不声不响，却一刻也少不了细心照料。 集群由 12 台 GPU 虚拟机组成，Grafana 看板监控 GPU 时长、显存、温度与功耗（已隐去团队与主机名称）。",
     "evidence_label": "git r2-cluster@b35bc99（本地仓库）",
     "id": "2026-11-10|r2-cluster"
    },
@@ -675,6 +701,20 @@
     "title": "扛下 OpenEdu AI 最难的基础设施",
     "story": "管理员接手了 OpenEdu AI 中最棘手的基础设施：Elastic Stack 与 Ray Cluster，从 2025 年 1 月持续到 8 月，在私有仓库中提交 238 次，并在 3 月提交了两个配置相关的 pull request。 当时该系统已吸引超过 10 万名用户（数据由管理员提供）。",
     "evidence_label": "仓库 Openedu-teams/openedu-ai-infra（私有仓库）：管理员 238 次提交"
+   }
+  ],
+  "gallery": [
+   {
+    "id": "webdev",
+    "caption": "一个带商品列表的试验性购物车页面。"
+   },
+   {
+    "id": "randomwinner",
+    "caption": "随机抽取获胜者的抽奖游戏，接入 Web3 钱包。"
+   },
+   {
+    "id": "veline",
+    "caption": "一款金融应用的介绍页，深色背景配渐变标题。"
    }
   ]
  }

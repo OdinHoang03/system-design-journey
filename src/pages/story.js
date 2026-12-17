@@ -11,6 +11,7 @@ export default function Story() {
   const {i18n: ctx} = useDocusaurusContext();
   const lang = ctx.currentLocale.startsWith('zh') ? 'zh' : ctx.currentLocale === 'en' ? 'en' : 'vi';
   const blogHref = useBaseUrl('/blog/hai-nam-nhin-lai');
+  const imgBase = useBaseUrl('/img/journey/');
   const d = localize(data, i18n, lang);
   useEffect(() => {
     // eslint-disable-next-line no-new-func
@@ -18,7 +19,7 @@ export default function Story() {
   }, []);
   return (
     <Layout title={d.ui.page_title} description={d.ui.page_desc}>
-      <div dangerouslySetInnerHTML={{__html: storyHtml(d, {blogHref})}} />
+      <div dangerouslySetInnerHTML={{__html: storyHtml(d, {blogHref, img: (n) => `${imgBase}${n}.jpg`})}} />
     </Layout>
   );
 }

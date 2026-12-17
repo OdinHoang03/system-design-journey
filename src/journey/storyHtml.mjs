@@ -17,7 +17,8 @@ export function localize(data, i18n, lang = 'vi') {
     const o = ov && ov.milestones.find((x) => x.id === m.id);
     return o ? {...m, title: o.title, story: o.story, evidence: {...m.evidence, label: o.evidence_label}} : m;
   });
-  return {...data, phases, milestones, ui, lang, scope: ov?.scope || data.scope, privacy: ov?.privacy || data.privacy};
+  const gallery = (data.gallery || []).map((g) => ({...g, ...(ov?.gallery?.find((x) => x.id === g.id) || {})}));
+  return {...data, phases, milestones, gallery, ui, lang, scope: ov?.scope || data.scope, privacy: ov?.privacy || data.privacy};
 }
 
 export function monthChart(series, ui, lang = 'vi', from = '2023-01') {
@@ -55,12 +56,18 @@ export function foldyChart(byProject, ui, lang = 'vi') {
     `</div><figcaption>${esc(fill(ui.foldy_caption, {total: fmtN(total, lang)}))}</figcaption></figure>`;
 }
 
-function card(m, ui, n) {
+function shot(item, ui, img) {
+  if (!item.image || !img) return '';
+  if (!item.site) return `<figure class="jr-shot"><span class="jr-shot-bar">${esc(item.image_label || '')}</span><img src="${esc(img(item.image))}" alt="${esc(ui.shot_alt)}: ${esc(item.image_label || '')}" loading="lazy" width="960"></figure>`;
+  return `<a class="jr-shot" href="${esc(item.site)}" target="_blank" rel="noopener"><span class="jr-shot-bar">${esc(item.site.replace(/^https?:\/\//, ''))}</span><img src="${esc(img(item.image))}" alt="${esc(ui.shot_alt)}: ${esc(item.site)}" loading="lazy" width="960" height="540"></a>`;
+}
+
+function card(m, ui, n, img) {
   const ev = m.evidence;
   const link = ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.label)}</a>` : `<span>${esc(ev.label)}</span>`;
   const file = m.project.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24) || 'memory';
   return `<article class="jr-win jr-card jr-reveal${m.kind === 'foldy' ? ' jr-card-foldy' : ''}"><div class="jr-bar"><span>${dot(m.date)}  ~/${file}.html</span><i aria-hidden="true">_ □ ×</i></div>` +
-    `<div class="jr-in-win"><div class="jr-proj"><span class="jr-no-card">#${String(n).padStart(2, '0')}</span> ${esc(m.project)}${m.visibility === 'private' ? ` <em>[${esc(ui.private)}]</em>` : ''}${m.kind === 'foldy' ? ` <b class="jr-new">${esc(ui.new_badge)}</b>` : ''}</div><h3>${esc(m.title)}</h3><p>${esc(m.story)}</p>` +
+    `<div class="jr-in-win"><div class="jr-proj"><span class="jr-no-card">#${String(n).padStart(2, '0')}</span> ${esc(m.project)}${m.visibility === 'private' ? ` <em>[${esc(ui.private)}]</em>` : ''}${m.kind === 'foldy' ? ` <b class="jr-new">${esc(ui.new_badge)}</b>` : ''}</div><h3>${esc(m.title)}</h3><p>${esc(m.story)}</p>${shot(m, ui, img)}${(m.extra_images || []).map((e) => shot(e, ui, img)).join('')}${m.site && !m.image ? `<div class="jr-site">${esc(ui.visit)} » <a href="${esc(m.site)}" target="_blank" rel="noopener">${esc(m.site.replace(/^https?:\/\//, ''))}</a></div>` : ''}` +
     `<div class="jr-ev">${esc(ui.evidence)} » ${link}</div></div></article>`;
 }
 
@@ -74,9 +81,10 @@ export function storyHtml(data, opts = {}) {
   const phases = data.phases.map((p, i) => {
     const ms = data.milestones.filter((m) => m.month >= p.range[0] && m.month <= p.range[1]);
     return `<section class="jr-phase" id="${p.id}"><header class="jr-reveal"><hr class="jr-rule"><div class="jr-chap"><b>${esc(ui.phase_label)} ${String(i + 1).padStart(2, '0')}</b> ${p.range[0].slice(0, 4)}–${p.range[1].slice(0, 4)}</div><h2>${esc(p.name)}</h2><p>${esc(p.tone)}</p></header>` +
-      `<div class="jr-line">${ms.map((m) => card(m, ui, ++n)).join('')}</div>` +
+      `<div class="jr-line">${ms.map((m) => card(m, ui, ++n, opts.img)).join('')}</div>` +
       (p.id === 'foldy' ? `<div class="jr-win jr-reveal"><div class="jr-bar"><span>foldy-tasks.exe</span><i aria-hidden="true">_ □ ×</i></div><div class="jr-in-win">${foldyChart(data.foldy_by_project, ui, lang)}</div></div>` : '') + `</section>`;
   }).join('');
+  const gallery = (data.gallery || []).length && opts.img ? `<section class="jr-sec jr-reveal"><hr class="jr-rule"><div class="jr-chap"><b>${esc(ui.gallery_title)}</b></div><h2>${esc(ui.gallery_title)}</h2><p class="jr-muted">${esc(ui.gallery_desc)}</p><div class="jr-gallery">${data.gallery.map((g) => `<figure class="jr-win"><div class="jr-bar"><span>${g.year}  ~/${esc(g.name)}</span><i aria-hidden="true">_ □ ×</i></div><div class="jr-in-win">${shot(g, ui, opts.img)}<figcaption>${esc(g.caption)}</figcaption></div></figure>`).join('')}</div></section>` : '';
   const arc = ARC.map(([d, k], i) => `<li><span class="jr-arc-n">${i + 1}</span><span class="jr-arc-d">${dot(d)}</span><b>${esc(ui[k])}</b></li>`).join('');
   return `<div class="jr jr-page" id="top" lang="${lang === 'zh' ? 'zh-Hans' : lang}">
 <div class="jr-wrap">
@@ -90,6 +98,7 @@ ${opts.blogHref ? `<a class="jr-btn" href="${esc(opts.blogHref)}">${esc(ui.butto
 </div></header>
 <section class="jr-arc jr-reveal"><h2 class="jr-kicker">${esc(ui.arc_title)}</h2><ol>${arc}</ol></section>
 ${phases}
+${gallery}
 <section class="jr-sec jr-reveal"><hr class="jr-rule"><div class="jr-chap"><b>${esc(ui.appendix_kicker)}</b></div><h2>${esc(ui.chart_title)}</h2><p class="jr-muted">${esc(ui.chart_desc)}</p><div class="jr-win"><div class="jr-bar"><span>stats.exe</span><i aria-hidden="true">_ □ ×</i></div><div class="jr-in-win">${monthChart(data.series, ui, lang)}</div></div></section>
 <footer class="jr-sec jr-reveal jr-end"><hr class="jr-rule"><h2>${esc(ui.end_title)}</h2><p>${esc(fill(ui.end_today, {date: dot(data.generated)}))} ${esc(ui.end_text)}</p>
 <p class="jr-muted jr-src">${esc(ui.sources)}: ${esc(data.scope)}. ${esc(data.privacy)}</p>
