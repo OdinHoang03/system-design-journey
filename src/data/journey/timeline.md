@@ -92,7 +92,7 @@ Quét bằng `gh api user/orgs --paginate`, đếm commit (author OdinHoang03, t
 | AI20K-Build-Phase-Cohort-4 | 0 | 0 | 0 |
 | **Tổng** | 509 | 10181 | 2817 |
 
-Ghi chú: commit đếm trên nhánh mặc định của repo; org `ai-thuc-chien`, `a20-ai-thuc-chien` có nhiều repo mà mỗi repo chỉ vài commit (repo mẫu/template).
+Ghi chú: commit đếm trên nhánh mặc định của repo; org `ai-thuc-chien`, `a20-ai-thuc-chien` có nhiều repo mà mỗi repo chỉ vài commit.
 
 ## Cột mốc
 
