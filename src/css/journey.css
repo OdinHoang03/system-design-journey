@@ -108,3 +108,5 @@
 .jr-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
 .jr-gallery .jr-win { margin: 0; }
 .jr-gallery figcaption { font-size: .85rem; color: var(--jr-mut); }
+
+.jr-site { font: .78rem var(--jr-mono); margin: 0 0 .6rem; }

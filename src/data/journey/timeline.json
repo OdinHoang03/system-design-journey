@@ -900,7 +900,8 @@
     "label": "git aithucchien-season-2@02e811d (repo private)",
     "url": null
    },
-   "id": "2026-09-14|aithucchien-season-2"
+   "id": "2026-09-14|aithucchien-season-2",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-09-23",
@@ -914,7 +915,8 @@
     "label": "PR công khai #3",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/3"
    },
-   "id": "2026-09-23|thucchien.ai-docs"
+   "id": "2026-09-23|thucchien.ai-docs",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-10-08",
@@ -994,7 +996,8 @@
      "image": "aitc-question",
      "image_label": "AITC semifinal · live question (VTV2)"
     }
-   ]
+   ],
+   "site_note": ""
   },
   {
    "date": "2026-11-10",
@@ -1003,12 +1006,14 @@
    "visibility": "private",
    "kind": "repo",
    "title": "Âm thầm chăm sóc cụm 12 VM",
-   "story": "Quản lý cả cụm r2-vm01…12 bằng một repo cục bộ nằm gọn trên máy, chẳng có remote. Việc hậu trường lặng lẽ nhưng lúc nào cũng cần đôi tay tỉ mỉ.",
+   "story": "Quản lý cả cụm r2-vm01…12 bằng một repo cục bộ nằm gọn trên máy, chẳng có remote. Việc hậu trường lặng lẽ nhưng lúc nào cũng cần đôi tay tỉ mỉ. Cụm gồm 12 VM GPU, có bảng Grafana theo dõi GPU-giờ, VRAM, nhiệt độ và công suất (đã che tên đội và máy).",
    "evidence": {
     "label": "git r2-cluster@b35bc99 (repo local)",
     "url": null
    },
-   "id": "2026-11-10|r2-cluster"
+   "id": "2026-11-10|r2-cluster",
+   "image": "gpu-cluster",
+   "image_label": "GPU cluster · Grafana (team names masked)"
   },
   {
    "date": "2026-11-16",
@@ -1050,7 +1055,8 @@
     "label": "PR công khai #17–#19",
     "url": "https://github.com/OAI-Labs/thucchien.ai-docs/pull/17"
    },
-   "id": "2026-12-05|thucchien.ai-docs"
+   "id": "2026-12-05|thucchien.ai-docs",
+   "site": "https://docs.thucchien.ai/"
   },
   {
    "date": "2026-12-17",

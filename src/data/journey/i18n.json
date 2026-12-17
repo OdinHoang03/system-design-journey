@@ -331,7 +331,7 @@
    },
    {
     "title": "Quietly tending a cluster of 12 VMs",
-    "story": "Managed the whole r2-vm01…12 cluster from a single local repo sitting on disk, with no remote at all. Unseen backstage work, yet it always asks for a careful hand.",
+    "story": "Managed the whole r2-vm01…12 cluster from a single local repo sitting on disk, with no remote at all. Unseen backstage work, yet it always asks for a careful hand. The cluster is 12 GPU VMs with a Grafana board tracking GPU-hours, VRAM, temperature and power (team and host names masked).",
     "evidence_label": "git r2-cluster@b35bc99 (local repo)",
     "id": "2026-11-10|r2-cluster"
    },
@@ -656,7 +656,7 @@
    },
    {
     "title": "默默照看 12 台 VM 集群",
-    "story": "用一个安静躺在本地、没有 remote 的仓库，打理着整组 r2-vm01…12 集群。幕后的活儿总是不声不响，却一刻也少不了细心照料。",
+    "story": "用一个安静躺在本地、没有 remote 的仓库，打理着整组 r2-vm01…12 集群。幕后的活儿总是不声不响，却一刻也少不了细心照料。 集群由 12 台 GPU 虚拟机组成，Grafana 看板监控 GPU 时长、显存、温度与功耗（已隐去团队与主机名称）。",
     "evidence_label": "git r2-cluster@b35bc99（本地仓库）",
     "id": "2026-11-10|r2-cluster"
    },
