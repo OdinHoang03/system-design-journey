@@ -571,14 +571,20 @@
    "visibility": "public",
    "kind": "repo",
    "title": "Mở cửa hàng thương mại điện tử đầu tay",
-   "story": "Một repo thương mại điện tử đi kèm server riêng, đánh dấu 91 commit bền bỉ. Lần đầu tự tay ghép thành sản phẩm tròn trịa cả frontend lẫn backend.",
+   "story": "Một repo thương mại điện tử đi kèm server riêng, đánh dấu 91 commit bền bỉ. Lần đầu tự tay ghép thành sản phẩm tròn trịa cả frontend lẫn backend. Điểm nhấn là tìm kiếm sản phẩm bằng hình ảnh: người dùng tải một tấm ảnh lên, dịch vụ Flask trả về danh sách sản phẩm giống nhất và trang hiển thị năm kết quả đầu.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/shogear"
    },
    "id": "2023-09-30|ShoGear",
    "image": "shogear",
-   "site": "https://shogear.vercel.app/"
+   "site": "https://shogear.vercel.app/",
+   "extra_images": [
+    {
+     "image": "shogear-image-search",
+     "image_label": "ShoGear · tìm kiếm bằng hình ảnh"
+    }
+   ]
   },
   {
    "date": "2024-01-02",

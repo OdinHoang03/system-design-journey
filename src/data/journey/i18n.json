@@ -175,7 +175,7 @@
    },
    {
     "title": "Opening a first e-commerce storefront",
-    "story": "An e-commerce repo paired with its own server, spanning 91 steady commits. The first time stitching together a complete product across both frontend and backend.",
+    "story": "An e-commerce repo paired with its own server, spanning 91 steady commits. The first time stitching together a complete product across both frontend and backend. The highlight was searching products by image: the user uploads a photo, a Flask service returns the most similar products and the page shows the top five.",
     "evidence_label": "Public repo",
     "id": "2023-09-30|ShoGear"
    },
@@ -500,7 +500,7 @@
    },
    {
     "title": "亲手搭起第一家电商小店",
-    "story": "一个电商仓库配上独立服务端，留下一路坚持的 91 次 commit。第一次亲手将前端与后端拼合成一件完整的作品。",
+    "story": "一个电商仓库配上独立服务端，留下一路坚持的 91 次 commit。第一次亲手将前端与后端拼合成一件完整的作品。 亮点是以图搜商品：用户上传一张图片，Flask 服务返回最相似的商品，页面展示前五个结果。",
     "evidence_label": "公开仓库",
     "id": "2023-09-30|ShoGear"
    },
