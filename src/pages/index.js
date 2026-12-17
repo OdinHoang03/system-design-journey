@@ -16,7 +16,7 @@ export default function Home() {
         en: 'Learn system design through one developer’s journey from a tiny app to a million-user system.',
         zh: '跟随一位开发者把小应用做成百万用户系统的旅程,学习系统设计。',
       })}>
-      <header className={styles.hero}>
+      <header className={`${styles.hero} y2k-hero`}>
         <div className="container">
           <Heading as="h1" className={styles.title}>
             {l({vi: 'System Design Journey', en: 'System Design Journey', zh: '系统设计之旅'})}

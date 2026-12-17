@@ -26,5 +26,13 @@
   "item.label.Đại cương": {
     "message": "Outline",
     "description": "Navbar item with label Đại cương"
+  },
+  "item.label.Hành trình": {
+    "message": "Journey",
+    "description": "Navbar item with label Hành trình"
+  },
+  "item.label.Blog": {
+    "message": "Blog",
+    "description": "Navbar item with label Blog"
   }
 }

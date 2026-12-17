@@ -66,14 +66,14 @@ Ghi chú: số commit công khai không gồm repo private; PR có gồm repo pr
 
 ## Hoạt động theo organization (19 org + repo cá nhân)
 
-Quét bằng `gh api user/orgs --paginate`, đếm commit (author OdinHoang03, toàn lịch sử từ 2021-11) và PR theo repo. Chỉ giữ repo có hoạt động; số liệu tới 17/12/2026.
+Quét bằng `gh api user/orgs --paginate`, đếm commit (author OdinHoang03 và email phụ odin.hoang.dev@gmail.com, toàn lịch sử từ 2021-11) và PR theo repo. Chỉ giữ repo có hoạt động; số liệu tới 17/12/2026.
 
 | Org | Repo có hoạt động | Commit | PR |
 |---|---:|---:|---:|
-| OAI-Labs | 56 | 4432 | 2026 |
-| OdinHoang03 | 72 | 1818 | 261 |
-| Openedu-teams | 4 | 1325 | 397 |
-| plats-network | 10 | 804 | 98 |
+| OAI-Labs | 57 | 4465 | 2026 |
+| OdinHoang03 | 74 | 1851 | 261 |
+| Openedu-teams | 4 | 1445 | 397 |
+| plats-network | 11 | 930 | 98 |
 | Openedu-project | 1 | 695 | 0 |
 | Opensci-AI | 8 | 251 | 0 |
 | a20-ai-thuc-chien | 204 | 232 | 0 |
@@ -85,14 +85,12 @@ Quét bằng `gh api user/orgs --paginate`, đếm commit (author OdinHoang03, t
 | dream-ai-lab | 9 | 39 | 17 |
 | AI20K-Build-Phase | 1 | 26 | 6 |
 | AI20K-Build-Phase-Cohort-3 | 1 | 18 | 0 |
+| Neuris-lab | 2 | 15 | 0 |
 | AI20K-Build-Phase-Cohort-4A | 9 | 9 | 0 |
-| Neuris-lab | 1 | 1 | 0 |
 | AI20K-Build-Phase-Cohort-5 | 1 | 1 | 0 |
 | ai20k-org-test | 0 | 0 | 0 |
 | AI20K-Build-Phase-Cohort-4 | 0 | 0 | 0 |
-| **Tổng** | 509 | 10181 | 2817 |
-
-Ghi chú: commit đếm trên nhánh mặc định của repo; org `ai-thuc-chien`, `a20-ai-thuc-chien` có nhiều repo mà mỗi repo chỉ vài commit.
+| **Tổng** | 514 | 10507 | 2817 |
 
 ## Cột mốc
 
@@ -103,12 +101,15 @@ Ghi chú: commit đếm trên nhánh mặc định của repo; org `ai-thuc-chie
 - **2024-02-05** · Numerology: Một app nhỏ, tách riêng frontend và server. Dự án cá nhân nhỏ thôi nhưng đã ra dáng bài bản hẳn. Tách rạch ròi thành một repo frontend và một repo server riêng. ([Repo công khai](https://github.com/OdinHoang03/numerology))
 - **2024-05-13** · dexbox & pw-server: Vào nếp làm việc với 58 pull request. Hai dự án cá nhân private chạy song song, cứ mỗi thay đổi lại mở hẳn một PR tử tế. Thói quen làm việc theo nhánh cũng bắt đầu bền bỉ từ tháng này. (GitHub PR #1 của dexbox (repo private))
 - **2024-08-05** · Rewrite-GFI & Crypto-Panic-Telegram: Tháng 8/2024 bùng nổ: 107 pull request. Vừa viết lại một sản phẩm cũ, vừa dựng bot Telegram tin tức crypto ngay trong cùng một tháng. Đây cũng là lần đầu bước vào làm việc trong org OAI-Labs. (PR trong OAI-Labs (repo private))
-- **2024-10-07** · openedu-ai-core: Đặt viên gạch đầu cho OpenEdu AI Core. Pull request đầu tiên mở màn cho dự án AI của nền tảng giáo dục. Chẳng ngờ đây về sau lại trở thành repo nhiều commit nhất cả hành trình với 701 commit. ([Repo công khai](https://github.com/Openedu-project/openedu-ai-core))
+- **2024-08-27** · gfi-tooling-be: Backend công cụ GFI, 120 commit. Repo riêng tư dựng từ cuối tháng 8/2024 đến đầu 2025: phần backend của bộ công cụ GFI, do admin dẫn dắt triển khai. (Repo OAI-Labs/gfi-tooling-be (repo private): 120 commit, 1 người đóng góp)
+- **2024-10-07** · openedu-ai-core: Đặt viên gạch đầu cho OpenEdu AI Core. Pull request đầu tiên mở màn cho dự án AI của nền tảng giáo dục. Chẳng ngờ đây về sau lại trở thành repo nhiều commit nhất cả hành trình với 701 commit. Admin còn trực tiếp vận hành hệ thống này, từ code đến hạ tầng chạy thật. ([Repo công khai](https://github.com/Openedu-project/openedu-ai-core))
 - **2025-01-15** · pluton-core: Chạm ngõ Web3 và thế giới AI agent. Vừa giữ nhịp cho OpenEdu, vừa dựng lõi agent cho PlutonAi với 78 commit ở repo này. Tháng 1/2025 ấy cũng ghi nhận đỉnh 210 commit công khai của cả hành trình. ([Repo công khai](https://github.com/PlutonAi-HQ/pluton-core))
+- **2025-01-20** · openedu-ai-infra: Đảm nhiệm hạ tầng khó của OpenEdu AI. Admin nhận phần hạ tầng khó nhất của OpenEdu AI: Elastic Stack và Ray Cluster, từ tháng 1 đến tháng 8/2025, với 238 commit trên repo riêng tư và hai pull request cấu hình hồi tháng 3. Hệ thống khi đó đã thu hút hơn 100.000 người dùng (số do admin cung cấp). (Repo Openedu-teams/openedu-ai-infra (repo private): 238 commit của admin)
 - **2025-04-30** · openedu-ai-core: Tháng 4/2025 quay cuồng với 101 pull request. Hai dự án AI agent cùng chạy song song với 68 PR cho OpenEdu và 31 cho dự án agent thứ hai. Đó là tháng bận rộn nhất trước khi bước vào thời kỳ Phoenix. ([Repo công khai](https://github.com/Openedu-project/openedu-ai-core))
+- **2025-05-09** · gfi-trading-bot: Dẫn team làm bot giao dịch GFI. Admin dẫn team triển khai bot giao dịch: 84 commit trong hơn một tháng (9/5 đến 18/6/2025), trong đó 18 commit ký bằng một danh tính email phụ nên không hiện dưới tài khoản GitHub chính. (Repo OAI-Labs/gfi-trading-bot (repo private): 84 commit, 4 người đóng góp)
 - **2025-09-15** · ansible-litellm-proxy: Mở cổng AI đầu tiên cho mùa thực chiến. Dùng Ansible dựng lên LiteLLM proxy để làm một cửa duy nhất. Từ đây, các đội thi có một lối đi gọn gàng để gọi model. ([Repo công khai](https://github.com/OAI-Labs/ansible-litellm-proxy))
 - **2025-09-17** · thucchien.ai-docs: Trang tài liệu thucchien.ai ra đời. Trang docs công khai cho cuộc thi AI Thực Chiến chính thức lên sóng. Tỉ mỉ bồi đắp qua từng ngày, tính đến nay đã chạm mốc 223 commit. ([Repo công khai](https://github.com/OAI-Labs/thucchien.ai-docs))
-- **2026-01-29** · xfmr-zem: Dựng framework dữ liệu cho pipeline. Gom ZenML, NeMo Curator và DataJuicer về chung một mái nhà. Thành quả là một khung xử lý dữ liệu đa lĩnh vực gọn ghẽ. ([Repo công khai](https://github.com/OAI-Labs/xfmr-zem))
+- **2026-01-29** · xfmr-zem: Dựng framework dữ liệu cho pipeline. Gom ZenML, NeMo Curator và DataJuicer về chung một mái nhà. Thành quả là một khung xử lý dữ liệu đa lĩnh vực gọn ghẽ. Một dự án do admin dẫn dắt team triển khai: 5 người đóng góp, 89 commit, trong đó 31 commit của admin. ([Repo công khai (số liệu người đóng góp từ GitHub)](https://github.com/OAI-Labs/xfmr-zem))
 - **2026-03-10** · discord-agent-vbi: Con bot quản trị cho cộng đồng Discord. Một con bot mang cả admin API lẫn MCP server để chăm lo cho cộng đồng học viên. Chín tháng đồng hành bền bỉ gói gọn trong con số đẹp: 777 commit. (git discord-agent-vbi@e68c920 (repo private))
 - **2026-03-12** · agent-code-review (Phoenix): Phoenix cất cánh từ commit đầu tiên. Nền tảng AI20K chấm bài bằng agent bắt đầu từ khoảnh khắc này. Từ đó đến cuối năm là chặng đường miệt mài với hơn 5.000 commit trên mọi nhánh và hơn 1.100 pull request. (git agent-code-review@5c3f3fad (repo private))
 - **2026-04-23** · vibe-flow: Tự rèn công cụ cho chính mình. Viết riêng một plugin điều phối nhiều agent chạy theo từng làn sóng. Làm xong lại hào hứng gửi pull request đưa vào danh sách plugin cộng đồng. ([Repo công khai](https://github.com/OAI-Labs/vibe-flow))
