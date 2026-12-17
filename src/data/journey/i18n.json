@@ -2,7 +2,7 @@
  "vi": {
   "ui": {
    "eyebrow": "Ngoảnh lại 2021 – 2026",
-   "h1": "Hơn hai năm, từ dòng commit đầu tiên đến Foldy",
+   "h1": "Hơn năm năm, từ dòng commit đầu tiên đến Foldy",
    "lead": "Một dev, vài chục repo và những mùa bận rộn nối dài. Cuộn xuống để lần lại từng cột mốc.",
    "tile_commits": "commit công khai",
    "tile_prs": "pull request",
@@ -29,7 +29,7 @@
    "foldy_aria": "Số task Foldy theo dự án",
    "foldy_caption": "Task Foldy theo dự án, 26/10 đến 17/12/2026 (tổng {total})",
    "unclassified": "chưa phân loại",
-   "page_title": "Hơn hai năm nhìn lại",
+   "page_title": "Hơn năm năm nhìn lại",
    "page_desc": "Trang story cuộn theo mốc thời gian về hành trình làm dự án từ 2021 đến 2026.",
    "months": [
     "Th1",
@@ -71,7 +71,7 @@
  "en": {
   "ui": {
    "eyebrow": "Looking back, 2021 – 2026",
-   "h1": "Over two years, from the first commit to Foldy",
+   "h1": "Over five years, from the first commit to Foldy",
    "lead": "One dev, a few dozen repos, and one busy season after another. Scroll down to trace each milestone.",
    "tile_commits": "public commits",
    "tile_prs": "pull requests",
@@ -98,7 +98,7 @@
    "foldy_aria": "Foldy tasks by project",
    "foldy_caption": "Foldy tasks by project, Oct 26 to Dec 17, 2026 (total {total})",
    "unclassified": "unclassified",
-   "page_title": "Over two years, looking back",
+   "page_title": "Over five years, looking back",
    "page_desc": "A scrolling timeline story tracing a project journey from 2021 to 2026.",
    "months": [
     "Jan",
@@ -396,7 +396,7 @@
  "zh": {
   "ui": {
    "eyebrow": "回望 2021 – 2026",
-   "h1": "两年多时光，从第一行 commit 到 Foldy",
+   "h1": "五年多时光，从第一行 commit 到 Foldy",
    "lead": "一名开发者、几十个仓库，还有一季又一季连绵的忙碌。向下滚动，重走每一个里程碑。",
    "tile_commits": "公开 commit",
    "tile_prs": "pull request",
@@ -423,7 +423,7 @@
    "foldy_aria": "按项目统计的 Foldy 任务数",
    "foldy_caption": "按项目统计的 Foldy 任务，2026 年 10 月 26 日至 12 月 17 日（共 {total} 项）",
    "unclassified": "未分类",
-   "page_title": "两年多回望",
+   "page_title": "五年多回望",
    "page_desc": "按时间线滚动展开的 2021 至 2026 年项目旅程故事页。",
    "months": [
     "1月",
