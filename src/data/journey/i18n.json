@@ -154,202 +154,220 @@
   ],
   "milestones": [
    {
-    "i": 0,
     "title": "The first commit pinned to GitHub",
     "story": "A static website and a few dozen commits packed into that first month. Seeing those first words appear on the internet — a small joy that's hard to forget.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2021-11-08|ukaxg.github.io"
    },
    {
-    "i": 1,
     "title": "First team project: family tree software",
     "story": "Three steady months and 25 pull requests on a very first group project. Learning how to branch, review, and merge code alongside teammates for the first time.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2023-04-04|WinformFamilyTree"
    },
    {
-    "i": 2,
     "title": "Opening a first e-commerce storefront",
     "story": "An e-commerce repo paired with its own server, spanning 91 steady commits. The first time stitching together a complete product across both frontend and backend.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2023-09-30|ShoGear"
    },
    {
-    "i": 3,
     "title": "A month of experiments: 112 commits",
     "story": "From eye-tracking and image search to n-grams, every spark of an idea got tried out. The most experimental month wrapped up right before real-world projects began.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2024-01-02|Eye-tracking & truy xuất ảnh"
    },
    {
-    "i": 4,
     "title": "A small app, cleanly split into frontend and server",
     "story": "A modest personal project, yet already structured with real discipline. Cleanly split into a dedicated frontend repo and a separate server repo.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2024-02-05|Numerology"
    },
    {
-    "i": 5,
     "title": "Finding a rhythm with 58 pull requests",
     "story": "Two private personal projects running in parallel, with a proper PR opened for every single change. The habit of working cleanly on branches took root for good that month.",
-    "evidence_label": "GitHub PR #1 on dexbox (private repo)"
+    "evidence_label": "GitHub PR #1 on dexbox (private repo)",
+    "id": "2024-05-13|dexbox & pw-server"
    },
    {
-    "i": 6,
     "title": "An explosive August 2024: 107 pull requests",
     "story": "Rewriting an older product while building a Telegram crypto news bot, all in the same month. It was also the first step into working inside the OAI-Labs org.",
-    "evidence_label": "PRs in OAI-Labs (private repo)"
+    "evidence_label": "PRs in OAI-Labs (private repo)",
+    "id": "2024-08-05|Rewrite-GFI & Crypto-Panic-Telegram"
    },
    {
-    "i": 7,
     "title": "Laying the first stone for OpenEdu AI Core",
-    "story": "The first pull request kicked off the education platform's AI project. Little did anyone know it would grow into the most committed repo of the whole journey, reaching 701 commits.",
-    "evidence_label": "Public repo"
+    "story": "The first pull request kicked off the education platform's AI project. Little did anyone know it would grow into the most committed repo of the whole journey, reaching 701 commits. The admin also ran the system hands-on, from the code down to the production infrastructure.",
+    "evidence_label": "Public repo",
+    "id": "2024-10-07|openedu-ai-core"
    },
    {
-    "i": 8,
     "title": "Stepping into Web3 and AI agents",
     "story": "Keeping momentum on OpenEdu while building the agent core for PlutonAi, tallying 78 commits in that repo alone. That January 2025 also marked the journey's peak of 210 public commits.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2025-01-15|pluton-core"
    },
    {
-    "i": 9,
     "title": "A whirlwind April 2025 with 101 pull requests",
     "story": "Two AI agent projects running side by side — 68 PRs for OpenEdu and 31 for the second agent project. The busiest month before the Phoenix era began.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2025-04-30|openedu-ai-core"
    },
    {
-    "i": 10,
     "title": "Opening the first AI gateway for the competition",
     "story": "Spun up a LiteLLM proxy with Ansible to serve as a single front door. From there, competing teams had a clean, unified way to call models.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2025-09-15|ansible-litellm-proxy"
    },
    {
-    "i": 11,
     "title": "The thucchien.ai docs site goes live",
     "story": "The public documentation site for the AI Thực Chiến competition officially launched. Patiently tended day by day, it has reached 223 commits so far.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2025-09-17|thucchien.ai-docs"
    },
    {
-    "i": 12,
-    "title": "Building a data framework for pipelines",
-    "story": "Brought ZenML, NeMo Curator, and DataJuicer together under one roof. The result was a tidy, multi-domain data processing framework.",
-    "evidence_label": "Public repo"
+    "title": "Building a data framework for the pipeline",
+    "story": "Bringing ZenML, NeMo Curator, and DataJuicer together under one roof. The result is a clean, multi-domain data processing framework—a team project led by the admin with 5 contributors and 89 commits, including 31 commits from the admin.",
+    "evidence_label": "Public repo (contributor stats from GitHub)",
+    "id": "2026-01-29|xfmr-zem"
    },
    {
-    "i": 13,
     "title": "An admin bot for the Discord community",
     "story": "A bot equipped with both an admin API and an MCP server to look after the learner community. Nine months of steady care, summed up in a neat number: 777 commits.",
-    "evidence_label": "git discord-agent-vbi@e68c920 (private repo)"
+    "evidence_label": "git discord-agent-vbi@e68c920 (private repo)",
+    "id": "2026-03-10|discord-agent-vbi"
    },
    {
-    "i": 14,
     "title": "Phoenix takes flight from its first commit",
     "story": "The AI20K agent-based grading platform started right here. From that moment through the end of the year came a relentless stretch of over 5,000 commits across all branches and more than 1,100 pull requests.",
-    "evidence_label": "git agent-code-review@5c3f3fad (private repo)"
+    "evidence_label": "git agent-code-review@5c3f3fad (private repo)",
+    "id": "2026-03-12|agent-code-review (Phoenix)"
    },
    {
-    "i": 15,
     "title": "Forging a tool for everyday work",
     "story": "Wrote a custom plugin to orchestrate multiple agents running in waves. Once it was working, happily opened a pull request to submit it to the community plugin directory.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2026-04-23|vibe-flow"
    },
    {
-    "i": 16,
     "title": "Adding an authorization layer across the platform",
     "story": "Added RBAC with Casbin alongside user and cohort management screens. That was the turning point when Phoenix outgrew being just a tool and became a full-fledged platform.",
-    "evidence_label": "PRs OAI-24 to OAI-35 (private repo)"
+    "evidence_label": "PRs OAI-24 to OAI-35 (private repo)",
+    "id": "2026-05-09|agent-code-review"
    },
    {
-    "i": 17,
     "title": "Building the storefront for Demo Day",
     "story": "A dedicated Next.js frontend built just for the teams' showcase day. Clean and bright, giving every project the launch stage it deserved.",
-    "evidence_label": "git demo-day-frontend@eac6b68 (private repo)"
+    "evidence_label": "git demo-day-frontend@eac6b68 (private repo)",
+    "id": "2026-05-11|demo-day-frontend"
    },
    {
-    "i": 18,
     "title": "A three-day pivot for a new cohort",
     "story": "Both the Discord bot and Phoenix were reworked to welcome a new cohort. Teams were no longer tied to Discord roles, making onboarding lighter and far more flexible.",
-    "evidence_label": "Bot PRs #85–#88, Phoenix PRs #545–#547 (private repos)"
+    "evidence_label": "Bot PRs #85–#88, Phoenix PRs #545–#547 (private repos)",
+    "id": "2026-07-22|discord-agent-vbi & agent-code-review"
    },
    {
-    "i": 19,
     "title": "A detour into a wood-chopping game for air",
     "story": "Right in the middle of a packed season, carved out a playful little corner with a 3D Three.js game. 60 lighthearted commits, like pausing to catch a breath.",
-    "evidence_label": "Public repo"
+    "evidence_label": "Public repo",
+    "id": "2026-08-21|bo-cui-chill-game"
    },
    {
-    "i": 20,
     "title": "Replacing the backend core with Rust, piece by piece",
     "story": "Took the patient strangler fig path: sharing the same Postgres schema and swapping out the old backend one slice at a time. Rust modules quietly stepped into place without breaking stride.",
-    "evidence_label": "git acr-backend-rs@d143234 (private repo)"
+    "evidence_label": "git acr-backend-rs@d143234 (private repo)",
+    "id": "2026-09-07|acr-backend-rs"
    },
    {
-    "i": 21,
     "title": "Returning for AI Thực Chiến season 2",
     "story": "Built the LiteLLM gateway infrastructure and guides for the final round. This repo alone gathered 104 pull requests.",
-    "evidence_label": "git aithucchien-season-2@02e811d (private repo)"
+    "evidence_label": "git aithucchien-season-2@02e811d (private repo)",
+    "id": "2026-09-14|aithucchien-season-2"
    },
    {
-    "i": 22,
     "title": "Updating round 2 docs to Vertex AI",
     "story": "Moved the guides over to Vertex AI via the OpenAI-compatible API so everything ran more smoothly. Expanded the docs along the way to cover speech-to-text and Veo as well.",
-    "evidence_label": "Public PR #3"
+    "evidence_label": "Public PR #3",
+    "id": "2026-09-23|thucchien.ai-docs"
    },
    {
-    "i": 23,
     "title": "Sending a fix back upstream",
     "story": "Fixed how inline base64 payloads are counted during budget reservation in the LiteLLM proxy. Sending a patch back upstream always brings a quiet joy of its own.",
-    "evidence_label": "Public PR BerriAI/litellm #45281"
+    "evidence_label": "Public PR BerriAI/litellm #45281",
+    "id": "2026-10-08|litellm"
    },
    {
-    "i": 24,
     "title": "The day Foldy was born",
     "story": "Task #1 ran on October 26, introducing an orchestration assistant that quietly logs every piece of work. Barely 52 days later, the ledger already holds 1,176 tasks.",
-    "evidence_label": "Foldy task #1 (private repo; counts from the task ledger)"
+    "evidence_label": "Foldy task #1 (private repo; counts from the task ledger)",
+    "id": "2026-10-26|Foldy (work-tracker)"
    },
    {
-    "i": 25,
     "title": "A bustling week of six new projects",
     "story": "In just three days, ideas bloomed one after another: job hunting, resource scheduling, a Nhà Bè flood map, health research, explainer videos, and logical reasoning. Those few days felt like opening the floodgates on everything that had been simmering.",
-    "evidence_label": "First commits of 6 repos, Oct 27–29 (private repos)"
+    "evidence_label": "First commits of 6 repos, Oct 27–29 (private repos)",
+    "id": "2026-10-27|jobsurvey · resources-scheduling · floute · health-research · explainer-videos · logical-reasoning"
    },
    {
-    "i": 26,
     "title": "The day this blog corner began",
     "story": "A full day tucked into ten pull requests to build this little home on the web. 29 posts went live all at once across all three languages: vi/en/zh.",
-    "evidence_label": "Public PR #1"
+    "evidence_label": "Public PR #1",
+    "id": "2026-11-02|system-design-journey"
    },
    {
-    "i": 27,
     "title": "Building the AITC Semifinals tournament system",
     "story": "Paired a Go API with Vite/shadcn to build the entire system for the semifinal round. The sprint climbed to 188 pull requests, with 122 of them landing in December alone.",
-    "evidence_label": "git aitc-tournament@9eadb45 (private repo)"
+    "evidence_label": "git aitc-tournament@9eadb45 (private repo)",
+    "id": "2026-11-07|aitc-tournament"
    },
    {
-    "i": 28,
     "title": "Quietly tending a cluster of 12 VMs",
     "story": "Managed the whole r2-vm01…12 cluster from a single local repo sitting on disk, with no remote at all. Unseen backstage work, yet it always asks for a careful hand.",
-    "evidence_label": "git r2-cluster@b35bc99 (local repo)"
+    "evidence_label": "git r2-cluster@b35bc99 (local repo)",
+    "id": "2026-11-10|r2-cluster"
    },
    {
-    "i": 29,
     "title": "Bringing the AICAP annotation platform under one roof",
     "story": "Pulled the backend, SPA, and ops scripts off jumper and merged them into a single OAI-Labs repo. Scattered pieces finally found a neat place to belong.",
-    "evidence_label": "git aicap-annotation-platform@426060a (private repo)"
+    "evidence_label": "git aicap-annotation-platform@426060a (private repo)",
+    "id": "2026-11-16|aicap-annotation-platform"
    },
    {
-    "i": 30,
     "title": "Year's end, unwinding with playful code again",
     "story": "From a chibi life simulation on Vercel to a macOS-style Windows shell written in Rust. Even after a long, packed year, the simple joy of tinkering with toys is still right where it started.",
-    "evidence_label": "git life-sim@1287bb1, winmac-shell@a738990 (private repos)"
+    "evidence_label": "git life-sim@1287bb1, winmac-shell@a738990 (private repos)",
+    "id": "2026-11-25|life-sim · winmac-shell"
    },
    {
-    "i": 31,
     "title": "Locking in the API contract for head-to-head matches",
     "story": "Aligned every detail of the public docs with the tournament system. A thorough review stretch running from task #950 through #1005.",
-    "evidence_label": "Public PRs #17–#19"
+    "evidence_label": "Public PRs #17–#19",
+    "id": "2026-12-05|thucchien.ai-docs"
    },
    {
-    "i": 32,
     "title": "Today, pausing a beat to look back",
     "story": "It was task #1176 itself that wrote this story. Closing out a long chapter with a quiet moment to admire the footprints left behind.",
-    "evidence_label": "Foldy task #1176"
+    "evidence_label": "Foldy task #1176",
+    "id": "2026-12-17|system-design-journey"
+   },
+   {
+    "id": "2024-08-27|gfi-tooling-be",
+    "title": "GFI tooling backend, 120 commits",
+    "story": "A private repo built from late August 2024 through early 2025: the backend of the GFI tooling suite, with implementation led by the admin.",
+    "evidence_label": "Repo OAI-Labs/gfi-tooling-be (private repo): 120 commits, 1 contributor"
+   },
+   {
+    "id": "2025-05-09|gfi-trading-bot",
+    "title": "Leading the team on the GFI trading bot",
+    "story": "The admin led the team in building the trading bot: 84 commits over a little more than a month (May 9 to June 18, 2025), including 18 commits signed with a secondary email identity that don't show up under the main GitHub account.",
+    "evidence_label": "Repo OAI-Labs/gfi-trading-bot (private repo): 84 commits, 4 contributors"
+   },
+   {
+    "id": "2025-01-20|openedu-ai-infra",
+    "title": "Taking on OpenEdu AI's hardest infrastructure",
+    "story": "The admin took on the toughest infrastructure of OpenEdu AI: Elastic Stack and a Ray Cluster, from January to August 2025, with 238 commits in a private repo and two configuration pull requests in March. The system had by then attracted more than 100,000 users (figure provided by the admin).",
+    "evidence_label": "Repo Openedu-teams/openedu-ai-infra (private repo): 238 commits by admin"
    }
   ]
  },
@@ -443,202 +461,220 @@
   ],
   "milestones": [
    {
-    "i": 0,
     "title": "第一行 commit 钉上 GitHub",
     "story": "一个静态网页、几十次 commit，装满了最初的那个月。第一次在互联网上看到自己写下的文字，这份小小的喜悦至今难忘。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2021-11-08|ukaxg.github.io"
    },
    {
-    "i": 1,
     "title": "人生首个团队项目：家谱软件",
     "story": "整整三个月、25 个 pull request，献给了第一个团队课程项目。第一次学会如何切分支、做 review，再和队友把代码合并到一起。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2023-04-04|WinformFamilyTree"
    },
    {
-    "i": 2,
     "title": "亲手搭起第一家电商小店",
     "story": "一个电商仓库配上独立服务端，留下一路坚持的 91 次 commit。第一次亲手将前端与后端拼合成一件完整的作品。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2023-09-30|ShoGear"
    },
    {
-    "i": 3,
     "title": "满是奇思妙想的试验月：112 次 commit",
     "story": "从 eye-tracking、以图搜图到 n-gram，脑中闪过的每一个念头都拿来试了一遍。在踏入真实项目之前，这个试验最密集的月份就此落幕。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2024-01-02|Eye-tracking & truy xuất ảnh"
    },
    {
-    "i": 4,
     "title": "一款小应用，前端与服务端各归其位",
     "story": "虽然只是个小小的个人项目，却已经有了像模像样的章法——清清楚楚地拆成了独立的前端仓库与服务端仓库。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2024-02-05|Numerology"
    },
    {
-    "i": 5,
     "title": "58 个 pull request，养成趁手的工作节奏",
     "story": "两个私有个人项目并行推进，哪怕每次改动都认认真真提一个 PR。按分支开发协作的习惯，也是从这个月扎下了根。",
-    "evidence_label": "dexbox 的 GitHub PR #1（私有仓库）"
+    "evidence_label": "dexbox 的 GitHub PR #1（私有仓库）",
+    "id": "2024-05-13|dexbox & pw-server"
    },
    {
-    "i": 6,
     "title": "高产的 2024 年 8 月：107 个 pull request",
     "story": "在同一个月里，一边重写旧产品，一边搭起推送加密资讯的 Telegram 机器人。这也是第一次踏入 OAI-Labs 组织开始工作。",
-    "evidence_label": "OAI-Labs 中的 PR（私有仓库）"
+    "evidence_label": "OAI-Labs 中的 PR（私有仓库）",
+    "id": "2024-08-05|Rewrite-GFI & Crypto-Panic-Telegram"
    },
    {
-    "i": 7,
     "title": "为 OpenEdu AI Core 砌下第一块砖",
-    "story": "第一个 pull request 为这座教育平台的 AI 项目拉开序幕。当时未曾想到，它后来竟以 701 次 commit 成为整段旅程中提交最多的仓库。",
-    "evidence_label": "公开仓库"
+    "story": "第一个 pull request 为这座教育平台的 AI 项目拉开序幕。当时未曾想到，它后来竟以 701 次 commit 成为整段旅程中提交最多的仓库。 管理员还亲自负责这套系统的运维，从代码一直到线上基础设施。",
+    "evidence_label": "公开仓库",
+    "id": "2024-10-07|openedu-ai-core"
    },
    {
-    "i": 8,
     "title": "叩开 Web3 与 AI agent 的大门",
     "story": "一边稳住 OpenEdu 的节奏，一边为 PlutonAi 搭起 agent 核心，在这个仓库里写下 78 次 commit。2025 年 1 月也创下了整段旅程中单月 210 次公开 commit 的高峰。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2025-01-15|pluton-core"
    },
    {
-    "i": 9,
     "title": "步履不停的 2025 年 4 月：101 个 pull request",
     "story": "两个 AI agent 项目齐头并进：OpenEdu 占了 68 个 PR，另一个 agent 项目占了 31 个。那是迈入 Phoenix 时期之前最忙碌的一个月。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2025-04-30|openedu-ai-core"
    },
    {
-    "i": 10,
     "title": "为实战季推开第一扇 AI 网关",
     "story": "用 Ansible 搭起 LiteLLM proxy 作为统一入口。从此，各支参赛队伍有了一条干净利落调用模型的通道。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2025-09-15|ansible-litellm-proxy"
    },
    {
-    "i": 11,
     "title": "thucchien.ai 文档站诞生",
     "story": "面向 AI Thực Chiến 大赛的公开文档站正式上线。日复一日细心打磨，如今已累积到 223 次 commit。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2025-09-17|thucchien.ai-docs"
    },
    {
-    "i": 12,
-    "title": "为流水线搭起数据处理框架",
-    "story": "将 ZenML、NeMo Curator 与 DataJuicer 聚在同一屋檐下，最终收拢成一套清爽利落的跨领域数据处理框架。",
-    "evidence_label": "公开仓库"
+    "title": "为流水线搭建数据框架",
+    "story": "将 ZenML、NeMo Curator 和 DataJuicer 汇聚在同一屋檐下，打造出一套清爽利落的跨领域数据处理框架。这是一个由管理员带领团队推进的项目：共有 5 位贡献者、89 次提交，其中 31 次来自管理员。",
+    "evidence_label": "公开仓库（贡献者数据来自 GitHub）",
+    "id": "2026-01-29|xfmr-zem"
    },
    {
-    "i": 13,
     "title": "守护 Discord 社区的管理机器人",
     "story": "一只集 admin API 与 MCP server 于一身的机器人，用来照料整个学员社区。九个月的朝夕相伴，定格在一个漂亮的数字上：777 次 commit。",
-    "evidence_label": "git discord-agent-vbi@e68c920（私有仓库）"
+    "evidence_label": "git discord-agent-vbi@e68c920（私有仓库）",
+    "id": "2026-03-10|discord-agent-vbi"
    },
    {
-    "i": 14,
     "title": "Phoenix 从第一笔 commit 振翅起飞",
     "story": "用 agent 批改作业的 AI20K 平台正是从这一刻起步。自此直到岁末，是一段全力以赴的长跑——全分支逾 5,000 次 commit、超过 1,100 个 pull request。",
-    "evidence_label": "git agent-code-review@5c3f3fad（私有仓库）"
+    "evidence_label": "git agent-code-review@5c3f3fad（私有仓库）",
+    "id": "2026-03-12|agent-code-review (Phoenix)"
    },
    {
-    "i": 15,
     "title": "亲手为自己锻造趁手工具",
     "story": "专门写了一款按波次调度多个 agent 的插件。完工后，还兴致勃勃地提了 pull request，把它送进社区插件列表。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2026-04-23|vibe-flow"
    },
    {
-    "i": 16,
     "title": "为整座平台补上权限防线",
     "story": "基于 Casbin 接入了 RBAC，并添上用户与期次管理页面。从那一刻起，Phoenix 真正长大成人，褪去工具的雏形，成为名副其实的平台。",
-    "evidence_label": "PR OAI-24 至 OAI-35（私有仓库）"
+    "evidence_label": "PR OAI-24 至 OAI-35（私有仓库）",
+    "id": "2026-05-09|agent-code-review"
    },
    {
-    "i": 17,
     "title": "为 Demo Day 搭起展示舞台",
     "story": "专门用 Next.js 搭了一套用于各队路演的前端页面。清爽明亮，让每一件作品都拥有配得上它的亮相舞台。",
-    "evidence_label": "git demo-day-frontend@eac6b68（私有仓库）"
+    "evidence_label": "git demo-day-frontend@eac6b68（私有仓库）",
+    "id": "2026-05-11|demo-day-frontend"
    },
    {
-    "i": 18,
     "title": "三天转向，迎接新一期学员",
     "story": "同时调整了 Discord 机器人与 Phoenix，好迎接新一期 cohort。各支队伍不再被绑定在 Discord 身份组上，报到上手也随之轻盈灵活了许多。",
-    "evidence_label": "机器人 PR #85–#88、Phoenix PR #545–#547（私有仓库）"
+    "evidence_label": "机器人 PR #85–#88、Phoenix PR #545–#547（私有仓库）",
+    "id": "2026-07-22|discord-agent-vbi & agent-code-review"
    },
    {
-    "i": 19,
     "title": "忙里偷闲，拐个弯做款劈柴小游戏",
     "story": "在连轴转的忙碌间隙，用一款 Three.js 3D 小游戏犒劳自己一方小天地。轻轻松松的 60 次 commit，就像一次深呼吸，帮自己缓过一口气。",
-    "evidence_label": "公开仓库"
+    "evidence_label": "公开仓库",
+    "id": "2026-08-21|bo-cui-chill-game"
    },
    {
-    "i": 20,
     "title": "用 Rust 一块块换掉后端内核",
     "story": "选择了足够耐心的 strangler fig 策略：共用同一套 Postgres schema，再一段一段替换旧后端。一块块 Rust 模块悄然顶上，丝毫没有打断线上运转的节拍。",
-    "evidence_label": "git acr-backend-rs@d143234（私有仓库）"
+    "evidence_label": "git acr-backend-rs@d143234（私有仓库）",
+    "id": "2026-09-07|acr-backend-rs"
    },
    {
-    "i": 21,
     "title": "重返 AI Thực Chiến 第 2 季",
     "story": "为总决赛搭建 LiteLLM gateway 基础设施并配套使用指南。单是这一个仓库，就攒下了整整 104 个 pull request。",
-    "evidence_label": "git aithucchien-season-2@02e811d（私有仓库）"
+    "evidence_label": "git aithucchien-season-2@02e811d（私有仓库）",
+    "id": "2026-09-14|aithucchien-season-2"
    },
    {
-    "i": 22,
     "title": "将第 2 轮文档切换至 Vertex AI",
     "story": "把指南切换为通过 OpenAI 标准接口调用 Vertex AI，让一切更顺畅。整套文档也顺势补全了 speech-to-text 与 Veo 的内容。",
-    "evidence_label": "公开 PR #3"
+    "evidence_label": "公开 PR #3",
+    "id": "2026-09-23|thucchien.ai-docs"
    },
    {
-    "i": 23,
     "title": "向上游送回一记补丁",
     "story": "修复了 LiteLLM proxy 在预算预留时对内联 base64 的计数方式。把补丁送回上游的那种雀跃，总是带着一种独一无二的滋味。",
-    "evidence_label": "公开 PR BerriAI/litellm #45281"
+    "evidence_label": "公开 PR BerriAI/litellm #45281",
+    "id": "2026-10-08|litellm"
    },
    {
-    "i": 24,
     "title": "Foldy 正式诞生的那一天",
     "story": "10 月 26 日，第 1 号任务跑了起来，这位默默记下每件事务的统筹助手由此登场。转眼不过 52 天，记事本已经厚厚写满了 1,176 项任务。",
-    "evidence_label": "Foldy 任务 #1（私有仓库；数据源自任务账本）"
+    "evidence_label": "Foldy 任务 #1（私有仓库；数据源自任务账本）",
+    "id": "2026-10-26|Foldy (work-tracker)"
    },
    {
-    "i": 25,
     "title": "热闹非凡的一周，六个新项目齐齐冒头",
     "story": "短短三天里，灵感接连绽放：求职、资源排程、Nhà Bè 内涝地图、健康研究、科普解说视频与逻辑推理。那几天就像拧开了阀门，积攒已久的念头一股脑全涌了出来。",
-    "evidence_label": "6 个仓库的首次 commit，10 月 27–29 日（私有仓库）"
+    "evidence_label": "6 个仓库的首次 commit，10 月 27–29 日（私有仓库）",
+    "id": "2026-10-27|jobsurvey · resources-scheduling · floute · health-research · explainer-videos · logical-reasoning"
    },
    {
-    "i": 26,
     "title": "这方博客小窝动工的日子",
     "story": "埋头忙活了整整一天，用十个 pull request 搭起这座小家。29 篇文章同时上线，备齐了 vi/en/zh 三种语言。",
-    "evidence_label": "公开 PR #1"
+    "evidence_label": "公开 PR #1",
+    "id": "2026-11-02|system-design-journey"
    },
    {
-    "i": 27,
     "title": "搭起 AITC 半决赛竞技系统",
     "story": "把 Go API 与 Vite/shadcn 拼在一起，为半决赛建起整套赛务系统。紧锣密鼓的推进一路冲到 188 个 pull request，单是 12 月就占了 122 个。",
-    "evidence_label": "git aitc-tournament@9eadb45（私有仓库）"
+    "evidence_label": "git aitc-tournament@9eadb45（私有仓库）",
+    "id": "2026-11-07|aitc-tournament"
    },
    {
-    "i": 28,
     "title": "默默照看 12 台 VM 集群",
     "story": "用一个安静躺在本地、没有 remote 的仓库，打理着整组 r2-vm01…12 集群。幕后的活儿总是不声不响，却一刻也少不了细心照料。",
-    "evidence_label": "git r2-cluster@b35bc99（本地仓库）"
+    "evidence_label": "git r2-cluster@b35bc99（本地仓库）",
+    "id": "2026-11-10|r2-cluster"
    },
    {
-    "i": 29,
     "title": "将 AICAP 标注平台收拢归一",
     "story": "把散落在 jumper 上的后端、SPA 和运维脚本全部归并进 OAI-Labs 的同一个仓库。零散的拼图，终于有了齐整妥帖的安身之处。",
-    "evidence_label": "git aicap-annotation-platform@426060a（私有仓库）"
+    "evidence_label": "git aicap-annotation-platform@426060a（私有仓库）",
+    "id": "2026-11-16|aicap-annotation-platform"
    },
    {
-    "i": 30,
     "title": "岁末放松一下，重拾折腾代码的乐趣",
     "story": "刚在 Vercel 上做完一款 Q 版人生模拟，转头又用 Rust 写起仿 macOS 风格的 Windows 界面。走过漫长而忙碌的一年，心里依然留着最初那份摆弄小玩具的兴致。",
-    "evidence_label": "git life-sim@1287bb1, winmac-shell@a738990（私有仓库）"
+    "evidence_label": "git life-sim@1287bb1, winmac-shell@a738990（私有仓库）",
+    "id": "2026-11-25|life-sim · winmac-shell"
    },
    {
-    "i": 31,
     "title": "敲定对抗赛的 API 契约",
     "story": "逐条校准公开文档，让它与赛务系统的每一处细节严丝合缝。这段细致的核对历程，从任务 #950 一路延续到 #1005。",
-    "evidence_label": "公开 PR #17–#19"
+    "evidence_label": "公开 PR #17–#19",
+    "id": "2026-12-05|thucchien.ai-docs"
    },
    {
-    "i": 32,
     "title": "今天，暂歇半拍回望来路",
     "story": "正是任务 #1176 写下了这个故事。在漫长一程的尾声，用片刻安静，细细端详一路走来的脚印。",
-    "evidence_label": "Foldy 任务 #1176"
+    "evidence_label": "Foldy 任务 #1176",
+    "id": "2026-12-17|system-design-journey"
+   },
+   {
+    "id": "2024-08-27|gfi-tooling-be",
+    "title": "GFI 工具后端，120 次提交",
+    "story": "从 2024 年 8 月底持续搭建至 2025 年初的私有仓库：由管理员主导开发的 GFI 工具套件后端。",
+    "evidence_label": "仓库 OAI-Labs/gfi-tooling-be（私有仓库）：120 次提交，1 位贡献者"
+   },
+   {
+    "id": "2025-05-09|gfi-trading-bot",
+    "title": "带领团队打造 GFI 交易机器人",
+    "story": "管理员带领团队落地交易机器人：一个多月内（2025 年 5 月 9 日至 6 月 18 日）共完成 84 次提交，其中 18 次使用了备用邮箱签名，因此未显示在主 GitHub 账号名下。",
+    "evidence_label": "仓库 OAI-Labs/gfi-trading-bot（私有仓库）：84 次提交，4 位贡献者"
+   },
+   {
+    "id": "2025-01-20|openedu-ai-infra",
+    "title": "扛下 OpenEdu AI 最难的基础设施",
+    "story": "管理员接手了 OpenEdu AI 中最棘手的基础设施：Elastic Stack 与 Ray Cluster，从 2025 年 1 月持续到 8 月，在私有仓库中提交 238 次，并在 3 月提交了两个配置相关的 pull request。 当时该系统已吸引超过 10 万名用户（数据由管理员提供）。",
+    "evidence_label": "仓库 Openedu-teams/openedu-ai-infra（私有仓库）：管理员 238 次提交"
    }
   ]
  }

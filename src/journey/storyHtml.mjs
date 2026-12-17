@@ -14,7 +14,7 @@ export function localize(data, i18n, lang = 'vi') {
   const ov = lang === 'vi' ? null : i18n[lang];
   const phases = data.phases.map((p, i) => ({...p, ...(ov ? ov.phases[i] : {})}));
   const milestones = data.milestones.map((m, i) => {
-    const o = ov && ov.milestones.find((x) => x.i === i);
+    const o = ov && ov.milestones.find((x) => x.id === m.id);
     return o ? {...m, title: o.title, story: o.story, evidence: {...m.evidence, label: o.evidence_label}} : m;
   });
   return {...data, phases, milestones, ui, lang, scope: ov?.scope || data.scope, privacy: ov?.privacy || data.privacy};

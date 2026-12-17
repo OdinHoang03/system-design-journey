@@ -2,9 +2,7 @@
 .jr { --jr-desk:#1f7a6d; --jr-win:#f4f1e4; --jr-ink:#1d1d1b; --jr-mut:#555248; --jr-green:#2c6e49; --jr-green2:#4f9d73; --jr-gold:#e0a526; --jr-red:#c0392b; --jr-bd:#8d8a7a;
   --jr-sans: Verdana, 'Trebuchet MS', 'Noto Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; --jr-mono: 'Courier New', Courier, 'Noto Sans Mono', monospace;
   color: var(--jr-ink); font-family: var(--jr-sans); line-height: 1.6; font-size: 15px;
-  background-color: var(--jr-desk);
-  background-image: linear-gradient(45deg, rgba(255,255,255,.06) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.06) 75%), linear-gradient(45deg, rgba(255,255,255,.06) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.06) 75%);
-  background-size: 24px 24px; background-position: 0 0, 12px 12px; }
+  background: transparent; }
 .jr * { box-sizing: border-box; }
 .jr-page { padding: 1rem 0 3rem; }
 .jr-embed { padding: .6rem; border: 2px outset #fff; margin: 1.2rem 0; background-color: var(--jr-win); }
