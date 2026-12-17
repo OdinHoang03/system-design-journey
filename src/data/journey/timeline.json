@@ -586,8 +586,8 @@
    "project": "Eye-tracking & truy xuất ảnh",
    "visibility": "public",
    "kind": "repo",
-   "title": "Tháng của những phép thử: 112 commit",
-   "story": "Từ eye-tracking, tìm ảnh đến n-gram, ý tưởng nào lóe lên cũng mang ra thử nghiệm. Tháng nhiều thí nghiệm nhất khép lại ngay trước khi bước vào làm dự án thật.",
+   "title": "Smart Reading App: đọc sách bằng ánh mắt",
+   "story": "Đồ án môn Xử lý ảnh và ứng dụng (CS406), nhóm ba người, tháng 1/2024. Webcam theo dõi khuôn mặt và đồng tử bằng WebGazer; người dùng hiệu chỉnh bằng cách bấm vào các điểm xanh để mô hình ánh xạ ánh nhìn sang toạ độ màn hình. Sau đó tải một file PDF lên, trang tự cuộn mượt theo mắt người đọc, không cần chạm chuột. Giao diện tiếng Việt, chạy hoàn toàn trên trình duyệt. Cũng trong tháng này, cả hành trình có 112 commit với các thí nghiệm khác như tìm ảnh và n-gram.",
    "evidence": {
     "label": "Repo công khai",
     "url": "https://github.com/OdinHoang03/eyetracking"
