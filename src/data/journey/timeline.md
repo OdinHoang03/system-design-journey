@@ -64,6 +64,36 @@ _Sinh ngày 2026-12-17. GitHub OdinHoang03 (commit công khai, PR công khai và
 
 Ghi chú: số commit công khai không gồm repo private; PR có gồm repo private.
 
+## Hoạt động theo organization (19 org + repo cá nhân)
+
+Quét bằng `gh api user/orgs --paginate`, đếm commit (author OdinHoang03, toàn lịch sử từ 2021-11) và PR theo repo. Chỉ giữ repo có hoạt động; số liệu tới 17/12/2026.
+
+| Org | Repo có hoạt động | Commit | PR |
+|---|---:|---:|---:|
+| OAI-Labs | 56 | 4432 | 2026 |
+| OdinHoang03 | 72 | 1818 | 261 |
+| Openedu-teams | 4 | 1325 | 397 |
+| plats-network | 10 | 804 | 98 |
+| Openedu-project | 1 | 695 | 0 |
+| Opensci-AI | 8 | 251 | 0 |
+| a20-ai-thuc-chien | 204 | 232 | 0 |
+| AI20K-Build-Cohort-2 | 9 | 145 | 11 |
+| ai-thuc-chien | 109 | 121 | 1 |
+| PlutonAi-HQ | 5 | 116 | 0 |
+| DeepSynth-HQ | 7 | 109 | 0 |
+| Vietnamese-Foundation-Model | 2 | 39 | 0 |
+| dream-ai-lab | 9 | 39 | 17 |
+| AI20K-Build-Phase | 1 | 26 | 6 |
+| AI20K-Build-Phase-Cohort-3 | 1 | 18 | 0 |
+| AI20K-Build-Phase-Cohort-4A | 9 | 9 | 0 |
+| Neuris-lab | 1 | 1 | 0 |
+| AI20K-Build-Phase-Cohort-5 | 1 | 1 | 0 |
+| ai20k-org-test | 0 | 0 | 0 |
+| AI20K-Build-Phase-Cohort-4 | 0 | 0 | 0 |
+| **Tổng** | 509 | 10181 | 2817 |
+
+Ghi chú: commit đếm trên nhánh mặc định của repo; org `ai-thuc-chien`, `a20-ai-thuc-chien` có nhiều repo mà mỗi repo chỉ vài commit (repo mẫu/template).
+
 ## Cột mốc
 
 - **2021-11-08** · ukaxg.github.io: Dòng commit đầu tiên trên GitHub. Trang web tĩnh, vài chục commit trong tháng đầu: lần đầu thấy chữ của mình hiện trên internet. ([Repo công khai](https://github.com/OdinHoang03/ukaxg.github.io))

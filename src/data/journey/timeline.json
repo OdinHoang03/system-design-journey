@@ -963,5 +963,130 @@
     "url": null
    }
   }
- ]
+ ],
+ "org_activity": {
+  "method": "gh api user/orgs --paginate (19 org) + repo cá nhân; mỗi repo: commits?author=OdinHoang03 (toàn lịch sử, từ 2021-11) và gh search prs --author; chỉ giữ repo có hoạt động",
+  "rows": [
+   {
+    "org": "OAI-Labs",
+    "repos_active": 56,
+    "commits": 4432,
+    "prs": 2026
+   },
+   {
+    "org": "OdinHoang03",
+    "repos_active": 72,
+    "commits": 1818,
+    "prs": 261
+   },
+   {
+    "org": "Openedu-teams",
+    "repos_active": 4,
+    "commits": 1325,
+    "prs": 397
+   },
+   {
+    "org": "plats-network",
+    "repos_active": 10,
+    "commits": 804,
+    "prs": 98
+   },
+   {
+    "org": "Openedu-project",
+    "repos_active": 1,
+    "commits": 695,
+    "prs": 0
+   },
+   {
+    "org": "Opensci-AI",
+    "repos_active": 8,
+    "commits": 251,
+    "prs": 0
+   },
+   {
+    "org": "a20-ai-thuc-chien",
+    "repos_active": 204,
+    "commits": 232,
+    "prs": 0
+   },
+   {
+    "org": "AI20K-Build-Cohort-2",
+    "repos_active": 9,
+    "commits": 145,
+    "prs": 11
+   },
+   {
+    "org": "ai-thuc-chien",
+    "repos_active": 109,
+    "commits": 121,
+    "prs": 1
+   },
+   {
+    "org": "PlutonAi-HQ",
+    "repos_active": 5,
+    "commits": 116,
+    "prs": 0
+   },
+   {
+    "org": "DeepSynth-HQ",
+    "repos_active": 7,
+    "commits": 109,
+    "prs": 0
+   },
+   {
+    "org": "Vietnamese-Foundation-Model",
+    "repos_active": 2,
+    "commits": 39,
+    "prs": 0
+   },
+   {
+    "org": "dream-ai-lab",
+    "repos_active": 9,
+    "commits": 39,
+    "prs": 17
+   },
+   {
+    "org": "AI20K-Build-Phase",
+    "repos_active": 1,
+    "commits": 26,
+    "prs": 6
+   },
+   {
+    "org": "AI20K-Build-Phase-Cohort-3",
+    "repos_active": 1,
+    "commits": 18,
+    "prs": 0
+   },
+   {
+    "org": "AI20K-Build-Phase-Cohort-4A",
+    "repos_active": 9,
+    "commits": 9,
+    "prs": 0
+   },
+   {
+    "org": "Neuris-lab",
+    "repos_active": 1,
+    "commits": 1,
+    "prs": 0
+   },
+   {
+    "org": "AI20K-Build-Phase-Cohort-5",
+    "repos_active": 1,
+    "commits": 1,
+    "prs": 0
+   },
+   {
+    "org": "ai20k-org-test",
+    "repos_active": 0,
+    "commits": 0,
+    "prs": 0
+   },
+   {
+    "org": "AI20K-Build-Phase-Cohort-4",
+    "repos_active": 0,
+    "commits": 0,
+    "prs": 0
+   }
+  ]
+ }
 }
